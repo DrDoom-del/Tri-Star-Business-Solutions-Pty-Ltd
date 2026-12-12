@@ -1,0 +1,13 @@
+{
+  "name": "tri-star-website",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Tri-Star Business Solutions website with daily FirstShop Best Tech Deals (all categories)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "specials": "node tools/firstshop-sync/specials-sync.js",
+    "specials:sample": "node tools/firstshop-sync/specials-sync.js --input tools/firstshop-sync/sample-products.json"
+  },
+  "engines": { "node": ">=18" }
+}
