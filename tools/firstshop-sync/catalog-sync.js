@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /* Tri-Star category catalogue sync.
    Saves the in-stock products of each category below to data/catalog-<id>.json,
-   which the category pages on the website (e.g. laptops.html) read.
+   which the category pages on the website (e.g. laptops.html) read. A category file is
+   only rewritten when its products changed; data/catalog-updated.json holds the last check time.
 
    Run:   node tools/firstshop-sync/catalog-sync.js
    Test:  node tools/firstshop-sync/catalog-sync.js --input tools/firstshop-sync/sample-products.json
@@ -18,9 +19,20 @@ const UA = 'TriStarCatalogBot/1.0 (+https://tri-star-technologies.wispbyte.org; 
 const MAX_PAGES = 6;      // 250 products per page
 const MIN_PRODUCTS = 5;   // fewer than this = something is wrong, keep the old file
 
-/* Add more categories here later (same shape). */
 const CATALOG = [
-  { id: 'laptops', name: 'Laptops', collection: 'laptops' }
+  { id: 'laptops', name: 'Laptops', collection: 'laptops', pages: 6 },
+  { id: 'computers-tablets', name: 'Computers & Tablets', collection: 'computers-tablets', pages: 4 },
+  { id: 'monitors', name: 'Monitors', collection: 'monitors', pages: 4 },
+  { id: 'printers-ink-toner', name: 'Printers, Ink & Toner', collection: 'printers-ink-toner', pages: 4 },
+  { id: 'pc-parts', name: 'PC Parts & Components', collection: 'parts-components', pages: 4 },
+  { id: 'computer-accessories', name: 'Computer Accessories', collection: 'computer-accessories', pages: 4 },
+  { id: 'wifi-networking', name: 'WiFi & Networking', collection: 'wifi-networking', pages: 4 },
+  { id: 'cctv-security', name: 'CCTV & Security', collection: 'cctv-security', pages: 4 },
+  { id: 'software', name: 'Software', collection: 'software', pages: 4 },
+  { id: 'drives-storage', name: 'Drives, Storage & Servers', collection: 'drives-storage', pages: 4 },
+  { id: 'tv-audio-video', name: 'TV, Audio & Video', collection: 'tv-audio-video', pages: 4 },
+  { id: 'office-supplies', name: 'Office Supplies & Power', collection: 'office-supplies', pages: 4 },
+  { id: 'clearance', name: 'Clearance', collection: 'clearance-sale', pages: 4 }
 ];
 
 /* FirstShop lists every product under the vendor "FirstShop", so the real brand
@@ -53,9 +65,9 @@ function brandFromTitle(title, vendor) {
 const arg = n => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] : null; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-async function fetchCollection(handle) {
+async function fetchCollection(handle, maxPages) {
   const products = [];
-  for (let page = 1; page <= MAX_PAGES; page++) {
+  for (let page = 1; page <= (maxPages || MAX_PAGES); page++) {
     const url = BASE + '/collections/' + handle + '/products.json?limit=250&page=' + page;
     const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
     if (!res.ok) throw new Error('FirstShop answered ' + res.status + ' for ' + url);
@@ -92,12 +104,18 @@ function toItem(p) {
 async function runCategory(cat, input) {
   const raw = input
     ? (JSON.parse(fs.readFileSync(input, 'utf8')).products || [])
-    : await fetchCollection(cat.collection);
+    : await fetchCollection(cat.collection, cat.pages);
   const seen = {}, items = [];
   raw.forEach(p => { const it = toItem(p); if (it && !seen[it.id]) { seen[it.id] = 1; items.push(it); } });
   console.log(cat.id + ': products ' + raw.length + ' | in stock ' + items.length);
   if (items.length < MIN_PRODUCTS) throw new Error(cat.id + ': too few products (' + items.length + '). Keeping the existing file.');
   const out = path.join(DATA_DIR, 'catalog-' + cat.id + '.json');
+  let previous = null;
+  try { previous = JSON.parse(fs.readFileSync(out, 'utf8')); } catch (e) { /* no earlier file */ }
+  if (previous && JSON.stringify(previous.products) === JSON.stringify(items)) {
+    console.log(cat.id + ': no changes, file left as it is');
+    return;
+  }
   const data = {
     generatedAt: new Date().toISOString(),
     source: input ? 'sample file' : BASE,
@@ -113,11 +131,14 @@ async function runCategory(cat, input) {
 
 async function run(input) {
   let ok = 0;
-  for (const cat of CATALOG) {
+  const list = input ? CATALOG.slice(0, 1) : CATALOG;   // sample file is for the first category only
+  for (const cat of list) {
     try { await runCategory(cat, input); ok++; } catch (e) { console.error(cat.id + ' failed: ' + e.message); }
     if (!input) await sleep(1200);
   }
   if (!ok) throw new Error('No category could be updated. Keeping existing files.');
+  /* Small file with the time of this check, so the pages can say when prices were last checked. */
+  fs.writeFileSync(path.join(DATA_DIR, 'catalog-updated.json'), JSON.stringify({ generatedAt: new Date().toISOString() }));
 }
 
 module.exports = { run, CATALOG };

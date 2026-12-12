@@ -1,18 +1,21 @@
-/* Tri-Star category page (e.g. laptops.html).
+/* Tri-Star category page (laptops.html, monitors.html, ...).
    Reads data/catalog-<category>.json (refreshed every 4 hours by the GitHub job,
    tools/firstshop-sync/catalog-sync.js), shows filters and product cards.
    Every product link goes to FirstShop with the Tri-Star referral code.
-   If the data cannot be loaded, a friendly message links to FirstShop. */
+   If the data cannot be loaded, a friendly message links to FirstShop.
+   Page settings come from data- attributes on #cat-root:
+   data-category, data-collection, data-label, data-emoji, data-specs ("1" = memory/storage filters). */
 (function () {
   var root = document.getElementById('cat-root');
   if (!root || !window.fetch) return;
   var CAT = root.getAttribute('data-category');
   var FS_COLLECTION = root.getAttribute('data-collection') || CAT;
+  var LABEL = root.getAttribute('data-label') || 'products';
+  var EMOJI = root.getAttribute('data-emoji') || '\uD83D\uDED2';
+  var WITH_SPECS = root.getAttribute('data-specs') === '1';
   var REF = window.FIRSTSHOP_REF || 'tri-star';
-  var DATA_URL = 'https://raw.githubusercontent.com/DrDoom-del/Tri-Star-Business-Solutions-Pty-Ltd/main/data/catalog-' + CAT + '.json';
-  var LOCAL_URL = 'data/catalog-' + CAT + '.json';
+  var RAW = 'https://raw.githubusercontent.com/DrDoom-del/Tri-Star-Business-Solutions-Pty-Ltd/main/data/';
   var STEP = 24, shown = STEP, all = [], view = [];
-
 
   /* FirstShop lists every product under the vendor "FirstShop", so the real brand
      is read from the start of the product title instead. */
@@ -55,6 +58,9 @@
   function link(handle) {
     return 'https://www.firstshop.co.za/products/' + encodeURIComponent(handle) + '?ref=' + encodeURIComponent(REF);
   }
+  function fsAll() {
+    return 'https://www.firstshop.co.za/collections/' + encodeURIComponent(FS_COLLECTION) + '?ref=' + encodeURIComponent(REF);
+  }
   function img(src) {
     if (!src) return '';
     try { var u = new URL(src); u.searchParams.set('width', '460'); return u.toString(); } catch (e) { return src; }
@@ -72,16 +78,19 @@
   function toGB(s) { var n = parseFloat(s); return /TB/i.test(s) ? n * 1000 : n; }
 
   function card(p) {
-    var s = p.sp, chips = [];
-    if (s.cpu) chips.push(s.cpu);
-    if (s.ram) chips.push(s.ram + ' RAM');
-    if (s.storage) chips.push(s.storage);
-    if (s.screen) chips.push(s.screen + '"');
+    var chips = [];
+    if (WITH_SPECS) {
+      var s = p.sp;
+      if (s.cpu) chips.push(s.cpu);
+      if (s.ram) chips.push(s.ram + ' RAM');
+      if (s.storage) chips.push(s.storage);
+      if (s.screen) chips.push(s.screen + '"');
+    }
     var pct = p.was ? Math.round((1 - p.price / p.was) * 100) : 0;
     return '<a class="sp-card" href="' + esc(link(p.handle)) + '" target="_blank" rel="sponsored noopener">' +
       (pct >= 3 ? '<span class="fsp-badge">' + pct + '% off</span>' : '') +
       '<span class="fsp-img sp-ph">' + (p.image ? '<img src="' + esc(img(p.image)) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
-      '<i aria-hidden="true">\uD83D\uDCBB</i></span>' +
+      '<i aria-hidden="true">' + EMOJI + '</i></span>' +
       '<span class="fsp-title">' + esc(p.title) + '</span>' +
       (chips.length ? '<ul class="sp-specs">' + chips.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' : '') +
       '<span class="sp-price"><b>' + rand(p.price) + '</b>' + (p.was ? '<s>' + rand(p.was) + '</s>' : '') + '</span>' +
@@ -89,17 +98,19 @@
       '<span class="fsp-buy">View on FirstShop \u2197</span></a>';
   }
 
-  function fillSelect(sel, values, label, sorter) {
-    var uniq = [];
-    values.forEach(function (v) { if (v && uniq.indexOf(v) < 0) uniq.push(v); });
+  function fillSelect(sel, values, label, sorter, minCount) {
+    if (!sel) return;
+    var counts = {};
+    values.forEach(function (v) { if (v) counts[v] = (counts[v] || 0) + 1; });
+    var uniq = Object.keys(counts).filter(function (v) { return counts[v] >= (minCount || 1); });
     uniq.sort(sorter || function (a, b) { return a.localeCompare(b); });
     sel.innerHTML = '<option value="">' + label + '</option>' +
-      uniq.map(function (v) { return '<option value="' + esc(v) + '">' + esc(v) + '</option>'; }).join('');
+      uniq.map(function (v) { return '<option value="' + esc(v) + '">' + esc(v) + ' (' + counts[v] + ')</option>'; }).join('');
   }
 
   function apply() {
     var q = (el.q.value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
-    var brand = el.brand.value, ram = el.ram.value, st = el.storage.value;
+    var brand = el.brand.value, ram = el.ram ? el.ram.value : '', st = el.storage ? el.storage.value : '';
     var min = parseFloat(el.min.value), max = parseFloat(el.max.value), sale = el.sale.checked;
     view = all.filter(function (p) {
       if (brand && p.brand !== brand) return false;
@@ -128,8 +139,8 @@
 
   function render() {
     if (!view.length) {
-      el.grid.innerHTML = '<p class="sp-empty">No laptops match those filters. Try clearing a filter, or <a href="https://www.firstshop.co.za/collections/' +
-        esc(FS_COLLECTION) + '?ref=' + esc(REF) + '" target="_blank" rel="sponsored noopener">browse all on FirstShop</a>.</p>';
+      el.grid.innerHTML = '<p class="sp-empty">No ' + esc(LABEL) + ' match those filters. Try clearing a filter, or <a href="' +
+        esc(fsAll()) + '" target="_blank" rel="sponsored noopener">browse all on FirstShop</a>.</p>';
     } else {
       el.grid.innerHTML = view.slice(0, shown).map(card).join('');
     }
@@ -137,30 +148,35 @@
     el.more.hidden = view.length <= shown;
   }
 
-  function init(d) {
+  function init(d, meta) {
     var list = (d && d.products) || [];
     if (!list.length) throw 0;
-    all = list.map(function (p, i) { p.i = i; p.brand = brandFromTitle(p.title, p.brand); p.sp = specs(p.title || ''); return p; });
-    fillSelect(el.brand, all.map(function (p) { return p.brand; }), 'All brands');
-    fillSelect(el.ram, all.map(function (p) { return p.sp.ram; }), 'Any memory', function (a, b) { return toGB(a) - toGB(b); });
-    fillSelect(el.storage, all.map(function (p) { return p.sp.storage; }), 'Any storage', function (a, b) { return toGB(a) - toGB(b); });
-    var when = new Date(d.generatedAt), stamp = '';
+    all = list.map(function (p, i) {
+      p.i = i; p.brand = brandFromTitle(p.title, p.brand); p.sp = WITH_SPECS ? specs(p.title || '') : { cpu: '', ram: '', storage: '', screen: '' };
+      return p;
+    });
+    fillSelect(el.brand, all.map(function (p) { return p.brand; }), 'All brands', null, 2);
+    if (WITH_SPECS) {
+      fillSelect(el.ram, all.map(function (p) { return p.sp.ram; }), 'Any memory', function (a, b) { return toGB(a) - toGB(b); });
+      fillSelect(el.storage, all.map(function (p) { return p.sp.storage; }), 'Any storage', function (a, b) { return toGB(a) - toGB(b); });
+    }
+    var when = new Date((meta && meta.generatedAt) || d.generatedAt), stamp = '';
     if (!isNaN(when)) {
       stamp = when.toLocaleString('en-ZA', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Johannesburg' });
       if (Date.now() - when.getTime() > 36 * 3600e3) stamp += ' (this list may be out of date)';
     }
-    el.meta.textContent = 'Prices and stock as listed on FirstShop' + (stamp ? ' on ' + stamp : '') +
+    el.meta.textContent = 'Prices and stock as listed on FirstShop on ' + (stamp || 'a recent update') +
       '. Lists refresh every few hours. FirstShop sets the final price and stock at checkout.';
     root.classList.add('is-ready');
     apply();
   }
 
-  function load() {
-    return fetch(DATA_URL, { cache: 'no-cache' }).then(function (r) {
+  function getJson(name) {
+    return fetch(RAW + name, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw 0;
       return r.json();
     }).catch(function () {
-      return fetch(LOCAL_URL, { cache: 'no-cache' }).then(function (r) {
+      return fetch('data/' + name, { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw 0;
         return r.json();
       });
@@ -168,18 +184,21 @@
   }
 
   ['input', 'change'].forEach(function (ev) {
-    [el.q, el.brand, el.ram, el.storage, el.min, el.max, el.sale, el.sort].forEach(function (c) { c.addEventListener(ev, apply); });
+    [el.q, el.brand, el.ram, el.storage, el.min, el.max, el.sale, el.sort].forEach(function (c) { if (c) c.addEventListener(ev, apply); });
   });
   el.reset.addEventListener('click', function () {
-    el.q.value = ''; el.brand.value = ''; el.ram.value = ''; el.storage.value = '';
+    el.q.value = ''; el.brand.value = ''; if (el.ram) el.ram.value = ''; if (el.storage) el.storage.value = '';
     el.min.value = ''; el.max.value = ''; el.sale.checked = false; el.sort.value = 'featured';
     apply();
   });
   el.more.addEventListener('click', function () { shown += STEP; render(); });
 
-  load().then(init).catch(function () {
-    el.grid.innerHTML = '<p class="sp-empty">This list is being refreshed. You can browse every laptop right now on ' +
-      '<a href="https://www.firstshop.co.za/collections/' + esc(FS_COLLECTION) + '?ref=' + esc(REF) + '" target="_blank" rel="sponsored noopener">FirstShop</a>, ' +
+  Promise.all([
+    getJson('catalog-' + CAT + '.json'),
+    getJson('catalog-updated.json').catch(function () { return null; })
+  ]).then(function (r) { init(r[0], r[1]); }).catch(function () {
+    el.grid.innerHTML = '<p class="sp-empty">This list is being refreshed. You can browse every product right now on ' +
+      '<a href="' + esc(fsAll()) + '" target="_blank" rel="sponsored noopener">FirstShop</a>, ' +
       'or go back to the <a href="shop.html">Shop</a> page.</p>';
     el.count.textContent = '';
   });
