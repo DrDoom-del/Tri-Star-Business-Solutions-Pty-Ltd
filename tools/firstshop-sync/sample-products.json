@@ -1,0 +1,346 @@
+{
+ "products": [
+  {
+   "id": 1000,
+   "title": "HP ProBook 4 G1iR 14-inch WUXGA Laptop - Intel Core 3 100U 512GB SSD 8GB RAM Win 11 Pro",
+   "handle": "hp-probook-4-g1ir-14-inch-wuxga-laptop-intel-core-3-100u-512gb-ssd-8gb-ram-win-11-pro-381853",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "12499.00",
+     "compare_at_price": "14699.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/d27k9at-windows-laptops-1227864708.jpg?v=1773851121"
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 5 120U 512GB SSD 8GB RAM Win 11 Pro Silver",
+   "handle": "hp-250r-g10-15-6-inch-fhd-laptop-intel-core-5-120u-512gb-ssd-8gb-ram-win-11-pro-silver-372255",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "14799.00",
+     "compare_at_price": "18599.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/c78e7at-windows-laptops-1193263899.jpg?v=1758113474"
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 7 150U 512GB SSD 8GB RAM Win 11 Pro Silver",
+   "handle": "hp-250r-g10-15-6-inch-fhd-laptop-intel-core-7-150u-512gb-ssd-8gb-ram-win-11-pro-silver-373126",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "17599.00",
+     "compare_at_price": "20599.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/c78f0at-windows-laptops-1197387875.jpg?v=1760366953"
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "title": "HP 255R G10 15.6-inch FHD Laptop - AMD Ryzen 3 7335U 512GB SSD 8GB RAM Win 11 Home Silver",
+   "handle": "hp-255r-g10-15-6-inch-fhd-laptop-amd-ryzen-3-7335u-512gb-ssd-8gb-ram-win-11-home-silver-378069",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "10499.00",
+     "compare_at_price": "12399.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/d0ml8at-windows-laptops-1217594028.jpg?v=1768949168"
+    }
+   ]
+  },
+  {
+   "id": 1004,
+   "title": "HP 15-fc0048ni 15.6-inch FHD Laptop - AMD Ryzen 7 7730U 512GB SSD 8GB RAM Win 11 Home Natural Silver",
+   "handle": "hp-15-fc0048ni-15-6-inch-fhd-laptop-amd-ryzen-7-7730u-512gb-ssd-8gb-ram-win-11-home-natural-silver-393977",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "13999.00",
+     "compare_at_price": "17399.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/d67r4ea-windows-laptops-1245088747.jpg?v=1781788127"
+    }
+   ]
+  },
+  {
+   "id": 1005,
+   "title": "HP 15-fd0150ni 15.6-inch FHD Laptop - Intel Core 7 150U 512GB SSD 16GB RAM Win 11 Home Diamond White",
+   "handle": "hp-15-fd0150ni-15-6-inch-fhd-laptop-intel-core-7-150u-512gb-ssd-16gb-ram-win-11-home-diamond-white-380242",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "16499.00",
+     "compare_at_price": "19399.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/d13q6ea-windows-laptops-1223796286.jpg?v=1772032929"
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "title": "HP 15-fd2015ni 15.6-inch FHD AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Home Natural Silver",
+   "handle": "hp-15-fd2015ni-15-6-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-home-natural-silver-393985",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "18799.00",
+     "compare_at_price": "21999.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/d6zt6ea-windows-laptops-1245088694.jpg?v=1781787683"
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "title": "Dell Pro 16 16-inch FHD+ AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Pro",
+   "handle": "dell-pro-16-16-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-pro-327325",
+   "vendor": "Dell",
+   "variants": [
+    {
+     "price": "29999.00",
+     "compare_at_price": "35099.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/bto107-pc16250-windows-laptops-1231407177.png?v=1775558743"
+    }
+   ]
+  },
+  {
+   "id": 1008,
+   "title": "Dell Pro 15 Essential 15.6-inch FHD Laptop - Intel Core i7-1355U 1TB SSD 16GB RAM Win 11 Home",
+   "handle": "dell-pro-15-essential-15-6-inch-fhd-laptop-intel-core-i7-1355u-1tb-ssd-16gb-ram-win-11-home-374948",
+   "vendor": "Dell",
+   "variants": [
+    {
+     "price": "19999.00",
+     "compare_at_price": "23399.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/pv15250-rplu-008-p-hom-windows-laptops-1231407182.png?v=1775558588"
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "title": "Dell Pro 16 Plus 16-inch FHD+ AI Laptop - Intel Core Ultra 7 268V 512GB SSD 32GB RAM Win 11 Pro",
+   "handle": "dell-pro-16-plus-16-inch-fhd-ai-laptop-intel-core-ultra-7-268v-512gb-ssd-32gb-ram-win-11-pro-376682",
+   "vendor": "Dell",
+   "variants": [
+    {
+     "price": "49999.00",
+     "compare_at_price": "55499.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/bto206-pb16250-windows-laptops-1209051060.jpg?v=1764240308"
+    }
+   ]
+  },
+  {
+   "id": 1010,
+   "title": "Dell Pro 14 Essential 14-inch FHD+ Laptop - Intel Core 7 150U 512GB SSD 16GB RAM Win 11 Pro",
+   "handle": "dell-pro-14-essential-14-inch-fhd-laptop-intel-core-7-150u-512gb-ssd-16gb-ram-win-11-pro-375210",
+   "vendor": "Dell",
+   "variants": [
+    {
+     "price": "24999.00",
+     "compare_at_price": "29299.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/pv14250-rplr-008-windows-laptops-1240622131.jpg?v=1779893095"
+    }
+   ]
+  },
+  {
+   "id": 1011,
+   "title": "ASUS ExpertBook B3 B3605CCA 16-inch WUXGA Laptop - Intel Core Ultra 5 125H 512GB SSD 8GB RAM Win 11 Pro",
+   "handle": "asus-expertbook-b3-b3605cca-16-inch-wuxga-laptop-intel-core-ultra-5-125h-512gb-ssd-8gb-ram-win-11-pro-376929",
+   "vendor": "ASUS",
+   "variants": [
+    {
+     "price": "19999.00",
+     "compare_at_price": "24599.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/90nx08n1-m00b90-windows-laptops-1210545970.jpg?v=1765270628"
+    }
+   ]
+  },
+  {
+   "id": 1012,
+   "title": "ASUS Vivobook Go 15 E1504TA 15.6-inch FHD Laptop - Intel N150 256GB UFS 8GB RAM Win 11 Home",
+   "handle": "asus-vivobook-go-15-e1504ta-15-6-inch-fhd-laptop-intel-n150-256gb-ufs-8gb-ram-win-11-home-379522",
+   "vendor": "ASUS",
+   "variants": [
+    {
+     "price": "6999.00",
+     "compare_at_price": "7999.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/90nb1542-m007d0-windows-laptops-1220758196.jpg?v=1770914409"
+    }
+   ]
+  },
+  {
+   "id": 1013,
+   "title": "Lenovo IdeaPad 1 14IJL7 14-inch FHD Laptop - Intel Celeron N4500 256GB SSD 8GB RAM Win 11 Home",
+   "handle": "lenovo-ideapad-1-14ijl7-14-inch-fhd-laptop-intel-celeron-n4500-256gb-ssd-8gb-ram-win-11-home-379207",
+   "vendor": "Lenovo",
+   "variants": [
+    {
+     "price": "7999.00",
+     "compare_at_price": "9399.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/82lv0082sa-windows-laptops-1219788097.jpg?v=1770633790"
+    }
+   ]
+  },
+  {
+   "id": 1014,
+   "title": "Lenovo IdeaPad Slim 3 15IWC11 15.3-inch WUXGA AI Laptop - Intel Core 7 350 512GB SSD 16GB RAM Win 11 Home",
+   "handle": "lenovo-ideapad-slim-3-15iwc11-15-3-inch-wuxga-ai-laptop-intel-core-7-350-512gb-ssd-16gb-ram-win-11-home-398935",
+   "vendor": "Lenovo",
+   "variants": [
+    {
+     "price": "18999.00",
+     "compare_at_price": "22999.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/83rr00cwsa-windows-laptops-1264184216.jpg?v=1792751736"
+    }
+   ]
+  },
+  {
+   "id": 1015,
+   "title": "Lenovo ThinkPad L14 G6 14-inch WUXGA AI Laptop - Intel Core Ultra 7 255U 1TB SSD 32GB RAM LTE Win 11 Pro",
+   "handle": "lenovo-thinkpad-l14-g6-14-inch-wuxga-ai-laptop-intel-core-ultra-7-255u-1tb-ssd-32gb-ram-lte-win-11-pro-389013",
+   "vendor": "Lenovo",
+   "variants": [
+    {
+     "price": "38999.00",
+     "compare_at_price": "43299.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/21s6007wza-windows-laptops-1238482051.jpg?v=1778827307"
+    }
+   ]
+  },
+  {
+   "id": 1016,
+   "title": "Lenovo LOQ 15IRX10 15.6-inch FHD Laptop - Intel Core i7-14700HX 1TB SSD 16GB SSD RTX 5050 Win 11 Home",
+   "handle": "lenovo-loq-15irx10-15-6-inch-fhd-laptop-intel-core-i7-14700hx-1tb-ssd-16gb-ssd-rtx-5050-win-11-home-389011",
+   "vendor": "Lenovo",
+   "variants": [
+    {
+     "price": "28999.00",
+     "compare_at_price": "33999.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/83je003psa-gaming-laptops-1238495849.jpg?v=1778834329"
+    }
+   ]
+  },
+  {
+   "id": 1017,
+   "title": "Dell Pro 14 Plus 14-inch FHD+ AI Laptop - Intel Core Ultra 7 266V 512GB SSD 16GB RAM Win 11 Pro",
+   "handle": "dell-pro-14-plus-14-inch-fhd-ai-laptop-intel-core-ultra-7-266v-512gb-ssd-16gb-ram-win-11-pro-376882",
+   "vendor": "Dell",
+   "variants": [
+    {
+     "price": "45499.00",
+     "compare_at_price": null,
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/bto216-pb14250-windows-laptops-1210405729.jpg?v=1765205705"
+    }
+   ]
+  },
+  {
+   "id": 1018,
+   "title": "HP 65W Type-C Notebook Charger 671R3UT",
+   "handle": "hp-65w-type-c-notebook-charger-671r3ut",
+   "vendor": "HP",
+   "variants": [
+    {
+     "price": "900.00",
+     "compare_at_price": "1200.00",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://www.firstshop.co.za/cdn/shop/files/671r3ut-battery-chargers-59606872752495.jpg?v=1736556937"
+    }
+   ]
+  }
+ ]
+}

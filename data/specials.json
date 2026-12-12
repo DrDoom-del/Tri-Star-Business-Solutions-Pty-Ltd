@@ -1,0 +1,245 @@
+{
+ "generatedAt": "2026-12-12T04:45:19.316Z",
+ "source": "sample file",
+ "topSaving": 5100,
+ "items": [
+  {
+   "id": "1007",
+   "title": "Dell Pro 16 16-inch FHD+ AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Pro",
+   "brand": "Dell",
+   "url": "https://www.firstshop.co.za/products/dell-pro-16-16-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-pro-327325",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/bto107-pc16250-windows-laptops-1231407177.png?v=1775558743&width=460",
+   "price": 29999,
+   "was": 35099,
+   "saving": 5100,
+   "pct": 15,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core Ultra 7 255U",
+    "ram": "16GB",
+    "storage": "512GB",
+    "screen": "16"
+   }
+  },
+  {
+   "id": "1016",
+   "title": "Lenovo LOQ 15IRX10 15.6-inch FHD Laptop - Intel Core i7-14700HX 1TB SSD 16GB SSD RTX 5050 Win 11 Home",
+   "brand": "Lenovo",
+   "url": "https://www.firstshop.co.za/products/lenovo-loq-15irx10-15-6-inch-fhd-laptop-intel-core-i7-14700hx-1tb-ssd-16gb-ssd-rtx-5050-win-11-home-389011",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/83je003psa-gaming-laptops-1238495849.jpg?v=1778834329&width=460",
+   "price": 28999,
+   "was": 33999,
+   "saving": 5000,
+   "pct": 15,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core i7-14700HX",
+    "ram": "",
+    "storage": "1TB",
+    "screen": "15.6"
+   }
+  },
+  {
+   "id": "1011",
+   "title": "ASUS ExpertBook B3 B3605CCA 16-inch WUXGA Laptop - Intel Core Ultra 5 125H 512GB SSD 8GB RAM Win 11 Pro",
+   "brand": "ASUS",
+   "url": "https://www.firstshop.co.za/products/asus-expertbook-b3-b3605cca-16-inch-wuxga-laptop-intel-core-ultra-5-125h-512gb-ssd-8gb-ram-win-11-pro-376929",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/90nx08n1-m00b90-windows-laptops-1210545970.jpg?v=1765270628&width=460",
+   "price": 19999,
+   "was": 24599,
+   "saving": 4600,
+   "pct": 19,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core Ultra 5 125H",
+    "ram": "8GB",
+    "storage": "512GB",
+    "screen": "16"
+   }
+  },
+  {
+   "id": "1014",
+   "title": "Lenovo IdeaPad Slim 3 15IWC11 15.3-inch WUXGA AI Laptop - Intel Core 7 350 512GB SSD 16GB RAM Win 11 Home",
+   "brand": "Lenovo",
+   "url": "https://www.firstshop.co.za/products/lenovo-ideapad-slim-3-15iwc11-15-3-inch-wuxga-ai-laptop-intel-core-7-350-512gb-ssd-16gb-ram-win-11-home-398935",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/83rr00cwsa-windows-laptops-1264184216.jpg?v=1792751736&width=460",
+   "price": 18999,
+   "was": 22999,
+   "saving": 4000,
+   "pct": 17,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core 7 350",
+    "ram": "16GB",
+    "storage": "512GB",
+    "screen": "15.3"
+   }
+  },
+  {
+   "id": "1001",
+   "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 5 120U 512GB SSD 8GB RAM Win 11 Pro Silver",
+   "brand": "HP",
+   "url": "https://www.firstshop.co.za/products/hp-250r-g10-15-6-inch-fhd-laptop-intel-core-5-120u-512gb-ssd-8gb-ram-win-11-pro-silver-372255",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/c78e7at-windows-laptops-1193263899.jpg?v=1758113474&width=460",
+   "price": 14799,
+   "was": 18599,
+   "saving": 3800,
+   "pct": 20,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core 5 120U",
+    "ram": "8GB",
+    "storage": "512GB",
+    "screen": "15.6"
+   }
+  },
+  {
+   "id": "1004",
+   "title": "HP 15-fc0048ni 15.6-inch FHD Laptop - AMD Ryzen 7 7730U 512GB SSD 8GB RAM Win 11 Home Natural Silver",
+   "brand": "HP",
+   "url": "https://www.firstshop.co.za/products/hp-15-fc0048ni-15-6-inch-fhd-laptop-amd-ryzen-7-7730u-512gb-ssd-8gb-ram-win-11-home-natural-silver-393977",
+   "image": "https://www.firstshop.co.za/cdn/shop/files/d67r4ea-windows-laptops-1245088747.jpg?v=1781788127&width=460",
+   "price": 13999,
+   "was": 17399,
+   "saving": 3400,
+   "pct": 20,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "AMD Ryzen 7 7730U",
+    "ram": "8GB",
+    "storage": "512GB",
+    "screen": "15.6"
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "laptops",
+   "name": "Laptops",
+   "collection": "laptops",
+   "icon": "💻",
+   "items": [
+    {
+     "id": "1011",
+     "title": "ASUS ExpertBook B3 B3605CCA 16-inch WUXGA Laptop - Intel Core Ultra 5 125H 512GB SSD 8GB RAM Win 11 Pro",
+     "brand": "ASUS",
+     "url": "https://www.firstshop.co.za/products/asus-expertbook-b3-b3605cca-16-inch-wuxga-laptop-intel-core-ultra-5-125h-512gb-ssd-8gb-ram-win-11-pro-376929",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/90nx08n1-m00b90-windows-laptops-1210545970.jpg?v=1765270628&width=460",
+     "price": 19999,
+     "was": 24599,
+     "saving": 4600,
+     "pct": 19,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core Ultra 5 125H",
+      "ram": "8GB",
+      "storage": "512GB",
+      "screen": "16"
+     }
+    },
+    {
+     "id": "1001",
+     "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 5 120U 512GB SSD 8GB RAM Win 11 Pro Silver",
+     "brand": "HP",
+     "url": "https://www.firstshop.co.za/products/hp-250r-g10-15-6-inch-fhd-laptop-intel-core-5-120u-512gb-ssd-8gb-ram-win-11-pro-silver-372255",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/c78e7at-windows-laptops-1193263899.jpg?v=1758113474&width=460",
+     "price": 14799,
+     "was": 18599,
+     "saving": 3800,
+     "pct": 20,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core 5 120U",
+      "ram": "8GB",
+      "storage": "512GB",
+      "screen": "15.6"
+     }
+    },
+    {
+     "id": "1004",
+     "title": "HP 15-fc0048ni 15.6-inch FHD Laptop - AMD Ryzen 7 7730U 512GB SSD 8GB RAM Win 11 Home Natural Silver",
+     "brand": "HP",
+     "url": "https://www.firstshop.co.za/products/hp-15-fc0048ni-15-6-inch-fhd-laptop-amd-ryzen-7-7730u-512gb-ssd-8gb-ram-win-11-home-natural-silver-393977",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/d67r4ea-windows-laptops-1245088747.jpg?v=1781788127&width=460",
+     "price": 13999,
+     "was": 17399,
+     "saving": 3400,
+     "pct": 20,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "AMD Ryzen 7 7730U",
+      "ram": "8GB",
+      "storage": "512GB",
+      "screen": "15.6"
+     }
+    },
+    {
+     "id": "1007",
+     "title": "Dell Pro 16 16-inch FHD+ AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Pro",
+     "brand": "Dell",
+     "url": "https://www.firstshop.co.za/products/dell-pro-16-16-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-pro-327325",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/bto107-pc16250-windows-laptops-1231407177.png?v=1775558743&width=460",
+     "price": 29999,
+     "was": 35099,
+     "saving": 5100,
+     "pct": 15,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core Ultra 7 255U",
+      "ram": "16GB",
+      "storage": "512GB",
+      "screen": "16"
+     }
+    },
+    {
+     "id": "1014",
+     "title": "Lenovo IdeaPad Slim 3 15IWC11 15.3-inch WUXGA AI Laptop - Intel Core 7 350 512GB SSD 16GB RAM Win 11 Home",
+     "brand": "Lenovo",
+     "url": "https://www.firstshop.co.za/products/lenovo-ideapad-slim-3-15iwc11-15-3-inch-wuxga-ai-laptop-intel-core-7-350-512gb-ssd-16gb-ram-win-11-home-398935",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/83rr00cwsa-windows-laptops-1264184216.jpg?v=1792751736&width=460",
+     "price": 18999,
+     "was": 22999,
+     "saving": 4000,
+     "pct": 17,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core 7 350",
+      "ram": "16GB",
+      "storage": "512GB",
+      "screen": "15.3"
+     }
+    },
+    {
+     "id": "1016",
+     "title": "Lenovo LOQ 15IRX10 15.6-inch FHD Laptop - Intel Core i7-14700HX 1TB SSD 16GB SSD RTX 5050 Win 11 Home",
+     "brand": "Lenovo",
+     "url": "https://www.firstshop.co.za/products/lenovo-loq-15irx10-15-6-inch-fhd-laptop-intel-core-i7-14700hx-1tb-ssd-16gb-ssd-rtx-5050-win-11-home-389011",
+     "image": "https://www.firstshop.co.za/cdn/shop/files/83je003psa-gaming-laptops-1238495849.jpg?v=1778834329&width=460",
+     "price": 28999,
+     "was": 33999,
+     "saving": 5000,
+     "pct": 15,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core i7-14700HX",
+      "ram": "",
+      "storage": "1TB",
+      "screen": "15.6"
+     }
+    }
+   ]
+  }
+ ]
+}
