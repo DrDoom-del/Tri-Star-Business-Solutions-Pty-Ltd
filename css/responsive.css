@@ -1,0 +1,576 @@
+/* ============================================================
+   Tri-Star Business Solutions – Responsive enhancements
+   Makes the site look polished on phones, tablets & desktops
+   ============================================================ */
+
+/* ---------- Base safety & touch ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: clip;
+}
+body {
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+img, video, svg, iframe {
+  max-width: 100%;
+  height: auto;
+}
+/* Comfortable tap targets */
+a, button, .btn, .filter-btn, .menu-toggle, .qopt, .shop-cat, .home-tile {
+  -webkit-tap-highlight-color: transparent;
+}
+.btn, .menu-toggle, .mobile-bar a, .filter-btn {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+/* ---------- Safe areas (notched phones) ---------- */
+@supports (padding: max(0px)) {
+  .site-header .nav-wrap {
+    padding-left: max(0px, env(safe-area-inset-left));
+    padding-right: max(0px, env(safe-area-inset-right));
+  }
+  .mobile-bar {
+    padding-left: max(8px, env(safe-area-inset-left));
+    padding-right: max(8px, env(safe-area-inset-right));
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- Tablet (≤1024px) ---------- */
+@media (max-width: 1024px) {
+  .wrap {
+    width: min(var(--max, 1160px), calc(100% - 36px));
+  }
+  .home-tiles {
+    gap: 12px;
+  }
+  .cards,
+  .services-grid {
+    gap: 14px;
+  }
+}
+
+/* ---------- Large phone / small tablet (≤900px) – already partially handled ---------- */
+@media (max-width: 900px) {
+  .wrap {
+    width: min(var(--max, 1160px), calc(100% - 28px));
+  }
+
+  /* Header polish */
+  .site-header .brand img {
+    width: 56px;
+    height: 56px;
+  }
+  .menu-toggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 10px 14px;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+
+  /* Nav drawer feel */
+  .nav-links {
+    max-height: calc(100vh - 74px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  }
+  .nav-links a {
+    padding: 14px 16px !important;
+    font-size: 1rem !important;
+    border-radius: 12px;
+  }
+  .nav-links a.nav-cta,
+  .nav-links a.nav-shop {
+    text-align: center;
+    margin-top: 8px !important;
+  }
+
+  /* Grids that should collapse earlier */
+  .also-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .custom-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .qgrid {
+    grid-template-columns: 1fr !important;
+  }
+  .qopts {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Hero tiles – keep readable */
+  .home-tiles {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px;
+  }
+  .home-tile-shop {
+    grid-column: 1 / -1;
+    order: -1;
+    justify-self: center;
+    width: min(100%, 380px);
+  }
+}
+
+/* ---------- Phone (≤700px) ---------- */
+@media (max-width: 700px) {
+  :root {
+    --sec-pad: 52px;
+    --hdr: 70px;
+  }
+
+  .wrap {
+    width: min(var(--max, 1160px), calc(100% - 24px));
+  }
+
+  .nav-wrap {
+    height: 70px !important;
+  }
+  .nav-links {
+    top: 70px !important;
+  }
+
+  /* Typography scale for phones */
+  h1 {
+    font-size: clamp(1.65rem, 7.5vw, 2.35rem) !important;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    font-size: clamp(1.45rem, 5.5vw, 1.9rem) !important;
+  }
+  h3 {
+    font-size: 1.05rem;
+  }
+  .section-head p,
+  .hero-copy > p {
+    font-size: 0.95rem !important;
+    line-height: 1.65;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 36px 0 48px !important;
+  }
+  .hero-center .hero-copy h1 {
+    font-size: clamp(1.55rem, 7vw, 2.1rem) !important;
+  }
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Full-width primary actions */
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Value strip – 2×2 then stack icons neatly */
+  .value-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .value-item {
+    padding: 14px 10px !important;
+    gap: 10px !important;
+  }
+  .value-item strong {
+    font-size: 0.82rem !important;
+  }
+  .value-item span:last-child {
+    font-size: 0.72rem !important;
+  }
+
+  /* Product grid already 2-col – tighten further */
+  #product-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+  #product-grid .product-card {
+    --pp: 10px;
+    border-radius: 14px;
+  }
+  #product-grid .product-card h3 {
+    font-size: 0.88rem !important;
+    line-height: 1.3;
+  }
+  #product-grid .product-price {
+    font-size: 0.82rem !important;
+  }
+
+  /* Shop categories */
+  .shop-cats {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+  }
+  .shop-cat {
+    padding: 14px !important;
+  }
+  .shop-cat b {
+    font-size: 0.88rem !important;
+  }
+
+  /* Cards / services single column */
+  .cards,
+  .services-grid,
+  .also-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Forms */
+  .contact-form,
+  .qstep,
+  .quote-panel {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .contact-form {
+    grid-template-columns: 1fr !important;
+  }
+  .field,
+  .qgroup,
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea,
+  select {
+    width: 100%;
+    max-width: 100%;
+  }
+  .qnav .btn {
+    min-height: 48px;
+    flex: 1 1 auto;
+  }
+  .q-steps {
+    gap: 6px !important;
+  }
+  .q-steps li {
+    font-size: 0.72rem !important;
+    padding: 6px 10px !important;
+  }
+
+  /* Footer */
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 10px 16px !important;
+  }
+
+  /* Signup bar */
+  .signup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .signup input[type="email"],
+  .signup .btn {
+    width: 100%;
+  }
+
+  /* Breadcrumbs on product pages */
+  .breadcrumb,
+  .crumbs {
+    font-size: 0.78rem;
+    flex-wrap: wrap;
+    gap: 4px;
+    line-height: 1.4;
+  }
+
+  /* Product hero / buy box */
+  .product-hero,
+  .buy-box,
+  .price-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .price-row {
+    gap: 10px;
+  }
+}
+
+/* ---------- Small phone (≤480px) ---------- */
+@media (max-width: 480px) {
+  :root {
+    --sec-pad: 44px;
+    --hdr: 64px;
+  }
+
+  .wrap {
+    width: min(var(--max, 1160px), calc(100% - 20px));
+  }
+
+  .nav-wrap {
+    height: 64px !important;
+    gap: 8px;
+  }
+  .nav-links {
+    top: 64px !important;
+    padding: 12px 16px 18px;
+  }
+
+  .site-header .brand {
+    gap: 8px !important;
+  }
+  .site-header .brand img {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  .site-header .brand .brand-copy strong {
+    font-size: 0.9rem !important;
+    line-height: 1.15;
+  }
+  .site-header .brand .brand-copy small {
+    font-size: 0.6rem !important;
+  }
+
+  .menu-toggle span {
+    /* Keep the word "Menu" on very small screens if space allows */
+  }
+
+  /* Hero even tighter */
+  .hero {
+    padding: 28px 0 40px !important;
+  }
+  .hero-center .hero-copy h1 {
+    font-size: 1.45rem !important;
+  }
+  .hero-center .hero-copy > p {
+    font-size: 0.9rem !important;
+  }
+
+  /* Home tiles – still 2 + featured shop */
+  .home-tiles {
+    gap: 10px !important;
+    margin-top: 22px !important;
+  }
+  .home-tile-shop {
+    width: 100%;
+  }
+  .tile-badge {
+    font-size: 0.72rem !important;
+    padding: 6px 14px !important;
+  }
+
+  /* Value strip – stack on very small phones */
+  .value-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .value-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 14px 8px !important;
+    gap: 6px !important;
+  }
+
+  /* Product cards – still 2 columns but very compact */
+  #product-grid {
+    gap: 8px !important;
+  }
+  #product-grid .product-card {
+    --pp: 8px;
+    border-radius: 12px;
+  }
+  #product-grid .product-card h3 {
+    font-size: 0.8rem !important;
+  }
+  #product-grid .product-price {
+    font-size: 0.78rem !important;
+  }
+  #product-grid .product-card .card-cta {
+    font-size: 0.72rem !important;
+  }
+
+  /* Shop cats single column when tiny */
+  .shop-cats {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Mobile bottom bar – roomier labels */
+  .mobile-bar {
+    padding: 6px 6px max(6px, env(safe-area-inset-bottom, 0px));
+    gap: 6px;
+  }
+  .mobile-bar a {
+    font-size: 0.78rem !important;
+    padding: 10px 4px !important;
+    border-radius: 10px;
+  }
+
+  /* Body padding for bottom bar */
+  body {
+    padding-bottom: 72px !important;
+  }
+
+  /* Section heads */
+  .section-head {
+    margin-bottom: 28px !important;
+  }
+
+  /* Buttons always full width on small phones for primary CTAs */
+  .actions .btn,
+  .hero-actions .btn,
+  .custom-cta .btn,
+  .signup .btn {
+    width: 100%;
+  }
+
+  /* Quote steps – hide text labels, keep numbers if cramped */
+  .q-steps li {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* ---------- Tiny phones (≤360px) ---------- */
+@media (max-width: 360px) {
+  .wrap {
+    width: calc(100% - 16px);
+  }
+  h1, .hero-center .hero-copy h1 {
+    font-size: 1.35rem !important;
+  }
+  .site-header .brand .brand-copy small {
+    display: none; /* save space */
+  }
+  #product-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6px !important;
+  }
+  .menu-toggle span {
+    display: none; /* icon only */
+  }
+  .menu-toggle {
+    padding: 10px 12px;
+  }
+}
+
+/* ---------- Landscape phones ---------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .hero {
+    padding: 24px 0 32px !important;
+  }
+  .nav-links {
+    max-height: calc(100vh - 60px);
+  }
+  .mobile-bar {
+    /* keep visible but slightly shorter */
+    padding-top: 4px;
+    padding-bottom: max(4px, env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- Prefer reduced motion already handled; ensure images don’t cause overflow ---------- */
+.home-tile img,
+.product-thumb,
+.shop-showroom-image,
+.support-image,
+.custom-dev-image,
+.about-image img,
+.hero-photo img {
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Chatbot widget – keep clear of mobile bar ---------- */
+@media (max-width: 700px) {
+  .tristar-chat-launcher,
+  #tristar-chat-btn,
+  .chat-fab,
+  [class*="chatbot"] button[class*="launcher"],
+  [class*="chat"] .launcher {
+    bottom: calc(72px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+/* ---------- Print (bonus) ---------- */
+@media print {
+  .mobile-bar,
+  .menu-toggle,
+  .site-header {
+    display: none !important;
+  }
+  body {
+    padding-bottom: 0 !important;
+    background: #fff;
+    color: #000;
+  }
+}
+
+/* ---------- Product pages – extra polish ---------- */
+@media (max-width: 700px) {
+  .product-layout,
+  .product-grid-layout,
+  .product-detail,
+  .detail-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .product-gallery,
+  .product-media,
+  .product-shot {
+    max-width: 100%;
+    margin-inline: auto;
+  }
+  .buy-actions,
+  .purchase-row,
+  .product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .buy-actions .btn,
+  .purchase-row .btn,
+  .product-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .price-pill,
+  .price-badge,
+  .product-price-large {
+    font-size: 1.15rem;
+  }
+  /* Feature lists */
+  .feature-list,
+  .tick-list {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ownership-banner {
+    padding: 18px !important;
+    border-radius: 16px !important;
+  }
+  .product-main h1 {
+    font-size: 1.55rem !important;
+  }
+}
+
+
+/* Shop category tiles — keep images compact */
+.shop-tile img{max-width:140px;max-height:140px}
+@media(max-width:560px){
+  .shop-tile{padding:8px 8px 12px}
+  .shop-tile img{max-width:110px;max-height:110px}
+  .shop-tile b{font-size:.78rem;min-height:2em}
+}

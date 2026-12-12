@@ -1,0 +1,312 @@
+/* ================================================================
+   TRI-STAR  -  LIGHT / WHITE THEME
+   ----------------------------------------------------------------
+   Makes the whole site mainly white so it matches the FirstShop
+   partner site (customers should not feel a "shock" when they click
+   through to the shop).
+
+   This file is loaded LAST on every page and overrides the original
+   dark navy colours. To go back to the old dark look, simply remove
+   the <link ... light-theme.css> line from the pages.
+
+   Quick colour controls are the variables just below.
+   ================================================================ */
+
+:root{
+  --bg:#ffffff;            /* page background */
+  --bg2:#f5f7fa;           /* soft off-white for alternating sections */
+  --panel:#ffffff;         /* cards / panels */
+  --panel2:#f3f6fb;
+  --line:#e2e8f0;          /* borders */
+  --text:#17233a;          /* main text */
+  --muted:#556377;         /* secondary text */
+  --cyan:#1f66d8;          /* accent (links, eyebrows, highlights) */
+  --blue:#2463d8;          /* buttons */
+  --accent:#1f66d8;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(20,40,80,.09);
+  --ts-soft:#f5f7fa;
+  --ts-soft2:#eef3fa;
+  --ts-ink:#17233a;
+  --ts-teal:#0f7377;
+}
+
+html,body{background:#fff;color:var(--text)}
+body{color:var(--text)}
+p{color:var(--muted)}
+::selection{background:#cfe0ff;color:#0b1c35}
+
+/* ---------- top bar + header ---------- */
+.topbar{background:#f5f7fa;border-bottom:1px solid var(--line);color:var(--muted)}
+.topbar a{color:#27456f}
+.topbar a:hover{color:var(--cyan)}
+.site-header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(20,40,80,.03)}
+.brand .brand-copy strong,.site-header .brand .brand-copy strong,.brand span{color:#10203a}
+.brand small,.brand .brand-copy small,.site-header .brand .brand-copy small{color:#5a6a80}
+.site-header .brand img.brand-badge{filter:drop-shadow(0 2px 6px rgba(20,40,80,.18))}
+.nav-links a{color:#2b3a52}
+.nav-links a:hover,.nav-links a.active{color:#0f1d33;background:#eef3fa}
+.nav-links a.nav-cta{background:var(--blue);color:#fff}
+.nav-links a.nav-cta:hover{background:#1b4fb0;color:#fff}
+.nav-links a.nav-md{color:#0f6b6f;background:#e9f6f6;border:1px solid #b9e0e0}
+.nav-links a.nav-md:hover{background:#d7eeee;color:#0a4f52;border-color:#8fcfcf}
+.menu-toggle{background:#fff;border:1px solid var(--line);color:#10203a}
+.nav-links{box-shadow:0 18px 40px rgba(20,40,80,.14)}
+@media(max-width:900px){.nav-links{background:rgba(255,255,255,.99);border-bottom:1px solid var(--line)}}
+.skip-link{background:var(--blue);color:#fff}
+
+/* ---------- hero / headings ---------- */
+.hero,.hero-center{
+  background:
+    radial-gradient(ellipse at 80% 10%,rgba(36,99,216,.08),transparent 45%),
+    linear-gradient(180deg,#f7f9fc 0%,#ffffff 100%);
+}
+.hero:after{background-image:linear-gradient(rgba(31,102,216,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(31,102,216,.045) 1px,transparent 1px)}
+h1,h2,h3,h4,.section-head h2,.hero h1{color:#10203a}
+.hero h1 span,.accent,.eyebrow,.text-link,.product-type,.mvg-label,.qstepnum,.product-card .about-link,.fs-dir-head,.firstshop-kicker{color:var(--cyan)}
+.eyebrow:before{background:var(--cyan)}
+.hero-copy>p,.hero-center .hero-copy>p,.section-head p,.intro-seo p{color:var(--muted)}
+.intro-seo strong{color:#10203a}
+.hero-orbit{border-color:rgba(31,102,216,.18);box-shadow:0 0 0 28px rgba(31,102,216,.03),0 0 0 58px rgba(31,102,216,.02)}
+.hero-note{color:var(--muted)}
+.hero-note b{color:var(--cyan)}
+.pulse-dot{background:var(--cyan);box-shadow:0 0 0 6px rgba(31,102,216,.14)}
+.hero-photo{background:#f3f6fb;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-photo:before{background:linear-gradient(0deg,rgba(10,25,50,.55),transparent 42%)}
+.hero-photo-caption{color:#fff}
+.hero-art{background:transparent}
+
+/* ---------- buttons ---------- */
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(36,99,216,.22)}
+.btn-primary:hover{background:#1b4fb0;color:#fff}
+.btn-outline{background:#fff;color:#17325c;border-color:#c5d3e6}
+.btn-outline:hover{background:#eef3fa;border-color:var(--cyan);color:#0f2a55}
+.btn-wa{background:#25d366;color:#04210f}
+.filter-btn{background:#fff;border:1px solid #d3dce9;color:#2b3a52}
+.filter-btn:hover,.filter-btn[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* ---------- strips, sections, panels ---------- */
+.value-strip,.also-section,.about-section{background:var(--ts-soft);border-color:var(--line)}
+.value-item span:last-child,.value-item span{color:var(--muted)}
+.value-icon,.card-icon,.support-icon{background:#e8f0fd;color:var(--cyan);border-color:#cfe0fb}
+.shop-section,.hardware-section,.support-showcase{background:linear-gradient(180deg,#f5f7fa,#ffffff);border-color:var(--line)}
+.custom-section,.contact-section,.catalogue-section{background:#fff;border-color:var(--line)}
+.md-home-band{background:linear-gradient(180deg,#f2f8f8,#ffffff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.md-home-copy .eyebrow,.md-home-copy h2 span{color:var(--ts-teal)}
+.md-home-copy .eyebrow:before{background:var(--ts-teal)}
+.md-home-pills span{background:#e5f4f4;color:#0c5f63;border:1px solid #b9e0e0}
+.md-home-card{background:#fff;border:1px solid #cfe5e5;box-shadow:var(--shadow)}
+.md-home-band .btn-outline{border-color:#8fcfcf;color:#0c5f63;background:#fff}
+
+.card,.custom-col,.faq-list details,.support-card,.support-intro-panel,.quote-panel,.contact-form,
+.shop-panel,.product-card,.fs-directory,.store-promos a,.principle,.mvg-card,.also-item,.category,.shop-cat,
+.hardware-options>div,.catalogue-note,.custom-proof,.support-bottom,.signup,.qdone,.q-summary,.about-image,
+.firstshop-partner,.store-banner{
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(20,40,80,.05);
+}
+.product-card,.card,.support-card,.faq-list details,.principle,.mvg-card{box-shadow:0 2px 10px rgba(20,40,80,.05)}
+.product-card:hover,.card:hover,.support-card:hover,.shop-cat:hover,.shop-cat:focus-visible,.also-item:hover,.store-promos a:hover,.category:hover{
+  border-color:#9dbdf0;box-shadow:0 10px 28px rgba(31,102,216,.14)
+}
+.card:before{background:linear-gradient(90deg,var(--cyan),transparent 75%)}
+.shop-panel,.support-intro-panel,.contact-form,.quote-panel{box-shadow:var(--shadow)}
+.shop-panel-top span{background:#e8f0fd;color:var(--cyan)}
+.about-image{background:#f5f7fa}
+.mvg-card,.principle,.catalogue-note,.custom-proof,.support-bottom,.signup{background:#f7f9fc}
+.support-intro-panel:after{background:rgba(31,102,216,.08)}
+.support-orbit{background:#e8f0fd;border-color:#cfe0fb;color:var(--cyan);box-shadow:none}
+.support-promise,.support-promise span{color:var(--muted)}
+.support-promise span{color:var(--cyan)}
+.support-card:hover{background:#fff}
+.support-card-copy small,.support-card-copy em{color:var(--muted)}
+.support-card-copy em{color:var(--cyan)}
+.category-icon{background:#e8f0fd;color:var(--cyan)}
+.category small,.shop-cat>span:last-child{color:var(--muted)}
+.shop-cat-icon{background:#0e2748;border-color:#cfe0fb}
+.hardware-visual{border-color:var(--line);box-shadow:var(--shadow)}
+.hardware-note{border-left-color:var(--cyan)}
+.hardware-copy>p,.hardware-options span{color:var(--muted)}
+.hardware-image-tag{background:rgba(10,25,50,.75);color:#fff}
+.product-thumb,.product-card .product-thumb{background:#eef3fa}
+.product-mark{background:#e8f0fd;border-color:#cfe0fb}
+.product-tags span,.tag-cloud a{background:#f1f5fb;border:1px solid var(--line);color:#2b3a52}
+.tag-cloud a:hover{border-color:var(--cyan);color:var(--cyan);background:#fff}
+a.product-card h3,.product-card h3,.custom-proof b,.catalogue-note strong,.principle b,.values-title,.q-summary b,.qstep legend strong,.qdone strong{color:#10203a}
+a.product-card p,a.product-card{color:var(--text)}
+a.product-card p{color:var(--muted)}
+.product-brand{color:#2463d8}
+.product-price{color:#fff;background:var(--blue)}
+.product-price.is-free{background:#1a9a52;color:#fff}
+.ready-collage img{box-shadow:0 4px 12px rgba(20,40,80,.1)}
+.support-image,.custom-dev-image,.shop-showroom-image,.service-image,.support-card-image{border-color:var(--line)}
+.tick-list,.tick-list li{color:var(--muted)}
+.tick-list li:before{color:var(--cyan)}
+.steps li:before,.q-steps li b{background:#e8f0fd;color:var(--cyan)}
+.steps span{color:var(--muted)}
+.faq-list summary{color:#10203a}
+.faq-list summary:after{color:var(--cyan)}
+.faq-list details p{color:var(--muted)}
+.no-products{border-color:#cfd9e8;color:var(--muted)}
+.company-registration{color:#5a6a80;border-top-color:var(--line)}
+
+/* ---------- forms ---------- */
+.field label,.qgroup>legend,.qgroup>.qlab{color:#22324d}
+.field input,.field select,.field textarea,.signup input[type=email],.catalogue-search input{
+  background:#fff;color:var(--text);border:1px solid #cdd7e6;
+}
+.field input::placeholder,.field textarea::placeholder,.catalogue-search input::placeholder{color:#8795aa}
+.field input:focus,.field select:focus,.field textarea:focus,.catalogue-search input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,102,216,.12)}
+.field select option{background:#fff;color:var(--text)}
+#status,#q-status,#signup-status,.q-consent,.qgroup .qhint{color:var(--muted)}
+.qopt{background:#fff;border:1px solid #cdd7e6;color:var(--text)}
+.qopt:hover{border-color:#8fb2ea}
+.qopt.is-on,.qopt:has(input:checked){background:#e8f0fd;border-color:var(--cyan);color:#10203a}
+.qerr{color:#c62828}
+.q-steps li{background:#f7f9fc;border:1px solid var(--line);color:var(--muted)}
+.q-steps li.is-on{background:#e8f0fd;border-color:var(--cyan);color:#10203a}
+.q-steps li.is-done{border-color:#9dbdf0;color:#2b3a52}
+.q-steps li.is-done b{background:var(--cyan);color:#fff}
+.q-progress{background:#e2e8f0}
+.q-progress i{background:linear-gradient(90deg,var(--cyan),#4388ff)}
+.q-close{background:#fff;border:1px solid var(--line);color:var(--muted)}
+.q-close:hover{border-color:var(--cyan);color:var(--cyan)}
+.q-summary span,.q-summary>span{color:var(--muted)}
+.q-summary>span{color:var(--cyan)}
+.q-summary div{border-bottom-color:var(--line)}
+.q-fallback{background:#eef4fe;border-left-color:var(--cyan)}
+.qdone{background:#eef8f1;border-color:#b5dfc3}
+
+/* ---------- contact ---------- */
+.contact-detail a,.contact-detail span,.contact-detail .num-label{color:var(--muted)}
+.contact-detail a:hover{color:var(--cyan)}
+.contact-detail .mail-icon{background:#e8f0fd;border:1px solid #cfe0fb;color:var(--cyan)}
+.mail-icon:hover,.mail-icon:focus-visible{background:var(--cyan);color:#fff;box-shadow:0 8px 22px rgba(31,102,216,.22)}
+.contact-detail .wa-icon{background:rgba(37,211,102,.14)}
+
+/* ---------- FirstShop section (the part that must feel like FirstShop) ---------- */
+.firstshop-partner{background:#fff;border:1px solid var(--line)}
+.firstshop-partner-copy strong{color:#10203a}
+.firstshop-partner-copy p{color:var(--muted)}
+.firstshop-logo-wrap{background:#061427;border-color:#cfe0fb}   /* logo is white, so it keeps a dark tile */
+.firstshop-checkout-note{color:var(--muted);border-top-color:var(--line)}
+.fs-directory{background:#f7f9fc}
+.fs-directory>p{color:var(--muted)}
+.fs-dir-links a,.fsp-tabs button,.store-chips a{background:#fff;border:1px solid #d3dce9;color:#2b3a52}
+.fs-dir-links a:hover,.fs-dir-links a:focus-visible,.store-chips a:hover{border-color:var(--cyan);color:var(--cyan);background:#fff}
+.fsp-tabs button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.fsp-search,.store-search input{background:#fff;border:1px solid #cdd7e6;color:#10203a}
+.fsp-card,.shop-tile{background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(20,40,80,.07)}
+.shop-tile:hover,.shop-tile:focus-visible{box-shadow:0 0 0 2px var(--cyan),0 12px 28px rgba(31,102,216,.16)}
+.store-banner{background:linear-gradient(135deg,#eaf1fd,#f7faff);border:1px solid #cfe0fb;box-shadow:var(--shadow)}
+.sb-copy p{color:var(--muted)}
+.sb-img{box-shadow:0 0 0 2px #cfe0fb,0 10px 30px rgba(31,102,216,.15)}
+.store-promos img,.store-promos i{background:#eef3fa}
+.store-promos small{color:var(--muted)}
+.shop-empty,.fsp-meta,.fsp-none{color:var(--muted)}
+
+/* ---------- home tiles ---------- */
+.home-tile{box-shadow:0 0 0 1px #d3dff2,0 6px 20px rgba(20,40,80,.1)}
+.home-tile:hover,.home-tile:focus-visible{box-shadow:0 0 0 2px var(--cyan),0 10px 28px rgba(31,102,216,.2)}
+.home-tile-shop{box-shadow:0 0 0 2px #4388ff,0 8px 26px rgba(36,99,216,.25)}
+.home-tile-shop:hover,.home-tile-shop:focus-visible{box-shadow:0 0 0 3px #75aaff,0 10px 30px rgba(36,99,216,.35)}
+
+/* ---------- footer + mobile bar ---------- */
+footer{background:#f5f7fa;border-top:1px solid var(--line)}
+.footer-brand span,.copyright,.footer-links a,.footer-contact,.footer-contact a{color:var(--muted)}
+.footer-links a:hover,.footer-contact a:hover{color:var(--cyan)}
+.footer-contact{border-top-color:var(--line)}
+.mobile-bar{background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(20,40,80,.08)}
+.mobile-bar a{background:#eef3fa;color:#17325c}
+.mobile-bar a.wa{background:#25d366;color:#04210f}
+.mobile-bar a.cta{background:var(--blue);color:#fff}
+
+/* ---------- generic safety net for inline-styled leftovers ---------- */
+hr{border-color:var(--line)}
+table{color:var(--text)}
+th,td{border-color:var(--line)}
+code,pre{color:#17325c}
+
+/* ================================================================
+   PRODUCT PAGES
+   ================================================================ */
+strong[style*="color:#fff"],b[style*="color:#fff"]{color:#10203a!important}
+.pp-price{color:#fff;background:var(--blue)}
+.pp-price.is-free{background:#1a9a52;color:#fff}
+.pp-price s,.pp-price del,.product-price s{color:#cfe0fb}
+.ownership-banner{
+  background:linear-gradient(120deg,#eef4fe,#f7faff)!important;
+  border:1px solid #cfe0fb!important;color:#17233a!important;box-shadow:var(--shadow)!important;
+}
+.ownership-kicker{color:#0f7a5a}
+.ownership-copy h2{color:#10203a}
+.ownership-copy h2 em{color:#0f7a5a}
+.ownership-copy p{color:var(--muted)}
+.ownership-stamp{background:#fff;border:1px solid #9fd7c3}
+.ownership-stamp strong{color:#0f7a5a}
+.ownership-stamp span{color:#10203a}
+.ownership-stamp small{color:var(--muted)}
+.buy-note,.rate-note,.usd-note{color:var(--muted)}
+.breadcrumb,.breadcrumb a,.crumbs,.crumbs a{color:var(--muted)}
+.breadcrumb a:hover,.crumbs a:hover{color:var(--cyan)}
+.more-software a,.more-links a,.also-links a{background:#fff;border:1px solid #d3dce9;color:#2b3a52}
+.more-software a:hover,.more-links a:hover,.also-links a:hover{border-color:var(--cyan);color:var(--cyan)}
+
+/* ================================================================
+   "THANK YOU" PAGE
+   ================================================================ */
+.thanks-card,.card-thanks,main .box{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);color:var(--text)}
+
+/* ================================================================
+   MATCHDESK PAGE (keeps its green accent, on white)
+   ================================================================ */
+section[style*="#0a1b31"],section[style*="#071326"]{background:#f5f7fa!important;border-color:var(--line)!important}
+.md-hero{background:radial-gradient(ellipse at 85% 15%,rgba(52,211,111,.12),transparent 42%),linear-gradient(180deg,#f7faf9,#ffffff)}
+.md-hero:after{opacity:.35}
+.md-hero h1 span,.md-score .mid span,.md-signal b,.md-icon,.md-step:before,.md-preview-top .live{color:#12804a}
+.md-kicker .pill-md{background:#e3f6ea;color:#12804a;border:1px solid #b5e0c6}
+.md-kicker .pill-soft{background:#e8f0fd;color:var(--cyan);border:1px solid #cfe0fb}
+.md-icon,.md-step:before{background:#e3f6ea}
+.md-preview{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.md-score{background:#f5f8fc;border:1px solid var(--line)}
+.md-score .team,.md-score b,.md-preview b,.md-preview strong{color:#10203a}
+.md-signal{background:#eaf7ef;border:1px solid #b5e0c6}
+.md-signal span,.md-score .team small{color:var(--muted)}
+.md-card,.md-panel,.md-step{background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(20,40,80,.05);color:var(--text)}
+.md-step{background:#f7f9fc;box-shadow:none}
+.md-card:hover{border-color:#9fd7b3;box-shadow:0 10px 28px rgba(18,128,74,.12)}
+.md-card h3,.md-step h3,.md-panel h3{color:#10203a}
+.md-card p,.md-step p,.md-panel p,.md-panel li{color:var(--muted)}
+.md-panel li:before{color:#12804a}
+.md-cta-band{background:linear-gradient(180deg,#f0f8f4,#ffffff);border-color:var(--line)}
+.md-cta-band h2{color:#10203a}
+.md-responsible{background:#fff7ea;border:1px solid #f2d6a4;color:#6b4a14}
+.md-responsible strong{color:#4d3409}
+
+/* ================================================================
+   "THANK YOU" PAGE
+   ================================================================ */
+.thanks-card,.card-thanks,main .box{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);color:var(--text)}
+
+/* ================================================================
+   TRI-STAR CHAT ASSISTANT  (white chat window)
+   ================================================================ */
+html #ts-chat-launcher,html #ts-chat-panel{
+  --ts-navy:#ffffff;--ts-navy2:#ffffff;--ts-panel:#f3f6fb;--ts-panel2:#f3f6fb;
+  --ts-blue:#2463d8;--ts-cyan:#1f66d8;--ts-silver:#2b3a52;--ts-silver2:#c3cfe0;
+  --ts-line:#e2e8f0;
+}
+html #ts-chat-panel{color:#17233a;box-shadow:0 20px 60px rgba(20,40,80,.28),0 0 0 1px #e2e8f0}
+html .ts-chat-intro{color:#2b3a52}
+html .ts-chat-msg.bot{color:#17233a;background:#f3f6fb}
+html .ts-chat-msg.user{background:linear-gradient(160deg,#2f6fe0,#1b4fb0);color:#fff}
+html .ts-chat-msg strong,html .ts-chat-msg b{color:#10203a}
+html .ts-chat-msg.user strong,html .ts-chat-msg.user b{color:#fff}
+html .ts-chat-msg a,html .ts-chat-foot a{color:#1f66d8}
+html .ts-chat-form input{background:#fff;color:#17233a;border:1px solid #cdd7e6}
+html .ts-chat-form input::placeholder{color:#8795aa}
+html .ts-chat-foot{color:#6b7a90}
+html .ts-sugg button,html .ts-chat-quick button{color:#2b3a52;border-color:#cdd7e6;background:#fff}
+html .ts-sugg button:hover,html .ts-chat-quick button:hover{background:#2463d8;border-color:#2463d8;color:#fff}
+html .ts-chat-launcher-label{background:#fff;color:#17325c;box-shadow:0 6px 18px rgba(20,40,80,.2);border:1px solid #e2e8f0}
