@@ -37,6 +37,33 @@ const CATEGORIES = [
   { id: 'top-deals', name: 'Top Deals', collection: 'special-deals', minPrice: 99, minSaving: 100, icon: '🔥' }
 ];
 
+/* FirstShop lists every product under the vendor "FirstShop", so the real brand
+   is read from the start of the product title instead. */
+var BRAND_LIST = ['HP', 'Dell', 'Lenovo', 'ASUS', 'Acer', 'Apple', 'MSI', 'Microsoft', 'Samsung', 'Huawei', 'Gigabyte',
+  'Razer', 'LG', 'Toshiba', 'Alienware', 'Honor', 'Xiaomi', 'Dynabook', 'Fujitsu', 'Panasonic', 'Google', 'Hisense', 'Epson',
+  'Canon', 'Brother', 'Kingston', 'Seagate', 'Western Digital', 'SanDisk', 'TP-Link', 'D-Link', 'Hikvision', 'Dahua',
+  'Logitech', 'Intel', 'AMD', 'Ubiquiti', 'Netgear', 'Sony', 'Philips', 'Corsair', 'Lexar', 'Crucial', 'Tenda', 'Mercusys',
+  'Ezviz', 'Reolink', 'Benq', 'AOC', 'ViewSonic', 'Xerox', 'Kaspersky', 'ESET', 'Norton', 'McAfee', 'Adobe'];
+function brandFromTitle(title, vendor) {
+  var v = String(vendor || '').trim();
+  if (v && !/^firstshop$/i.test(v)) return v;
+  var t = String(title || '').trim(), low = t.toLowerCase();
+  if (/^hewlett/.test(low)) return 'HP';
+  if (/^(macbook|imac|ipad|iphone)\b/.test(low)) return 'Apple';
+  if (/^(thinkpad|ideapad|thinkbook|legion|yoga|loq)\b/.test(low)) return 'Lenovo';
+  if (/^(zenbook|vivobook|expertbook|rog|tuf)\b/.test(low)) return 'ASUS';
+  if (/^(inspiron|latitude|vostro|xps|dell)\b/.test(low)) return 'Dell';
+  if (/^(probook|elitebook|pavilion|omen|victus|envy|zbook)\b/.test(low)) return 'HP';
+  if (/^(aspire|swift|nitro|predator|travelmate)\b/.test(low)) return 'Acer';
+  for (var i = 0; i < BRAND_LIST.length; i++) {
+    var b = BRAND_LIST[i].toLowerCase();
+    if (low === b || low.indexOf(b + ' ') === 0 || low.indexOf(b + '-') === 0) return BRAND_LIST[i];
+  }
+  var w = (t.split(/\s+/)[0] || '').replace(/[^A-Za-z0-9\-]/g, '');
+  if (!w) return 'Other';
+  return w === w.toUpperCase() ? w : w.charAt(0).toUpperCase() + w.slice(1);
+}
+
 const arg = n => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] : null; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -87,7 +114,7 @@ function toDeal(p, cat) {
   return {
     id: String(p.id),
     title: p.title,
-    brand: p.vendor || '',
+    brand: brandFromTitle(p.title, p.vendor),
     url: BASE + '/products/' + p.handle,
     image: image(p.images && p.images[0] && p.images[0].src),
     price: best.price,

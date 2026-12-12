@@ -13,6 +13,34 @@
   var LOCAL_URL = 'data/catalog-' + CAT + '.json';
   var STEP = 24, shown = STEP, all = [], view = [];
 
+
+  /* FirstShop lists every product under the vendor "FirstShop", so the real brand
+     is read from the start of the product title instead. */
+  var BRAND_LIST = ['HP', 'Dell', 'Lenovo', 'ASUS', 'Acer', 'Apple', 'MSI', 'Microsoft', 'Samsung', 'Huawei', 'Gigabyte',
+    'Razer', 'LG', 'Toshiba', 'Alienware', 'Honor', 'Xiaomi', 'Dynabook', 'Fujitsu', 'Panasonic', 'Google', 'Hisense', 'Epson',
+    'Canon', 'Brother', 'Kingston', 'Seagate', 'Western Digital', 'SanDisk', 'TP-Link', 'D-Link', 'Hikvision', 'Dahua',
+    'Logitech', 'Intel', 'AMD', 'Ubiquiti', 'Netgear', 'Sony', 'Philips', 'Corsair', 'Lexar', 'Crucial', 'Tenda', 'Mercusys',
+    'Ezviz', 'Reolink', 'Benq', 'AOC', 'ViewSonic', 'Xerox', 'Kaspersky', 'ESET', 'Norton', 'McAfee', 'Adobe'];
+  function brandFromTitle(title, vendor) {
+    var v = String(vendor || '').trim();
+    if (v && !/^firstshop$/i.test(v)) return v;
+    var t = String(title || '').trim(), low = t.toLowerCase();
+    if (/^hewlett/.test(low)) return 'HP';
+    if (/^(macbook|imac|ipad|iphone)\b/.test(low)) return 'Apple';
+    if (/^(thinkpad|ideapad|thinkbook|legion|yoga|loq)\b/.test(low)) return 'Lenovo';
+    if (/^(zenbook|vivobook|expertbook|rog|tuf)\b/.test(low)) return 'ASUS';
+    if (/^(inspiron|latitude|vostro|xps|dell)\b/.test(low)) return 'Dell';
+    if (/^(probook|elitebook|pavilion|omen|victus|envy|zbook)\b/.test(low)) return 'HP';
+    if (/^(aspire|swift|nitro|predator|travelmate)\b/.test(low)) return 'Acer';
+    for (var i = 0; i < BRAND_LIST.length; i++) {
+      var b = BRAND_LIST[i].toLowerCase();
+      if (low === b || low.indexOf(b + ' ') === 0 || low.indexOf(b + '-') === 0) return BRAND_LIST[i];
+    }
+    var w = (t.split(/\s+/)[0] || '').replace(/[^A-Za-z0-9\-]/g, '');
+    if (!w) return 'Other';
+    return w === w.toUpperCase() ? w : w.charAt(0).toUpperCase() + w.slice(1);
+  }
+
   var $ = function (id) { return document.getElementById(id); };
   var el = { q: $('cat-q'), brand: $('cat-brand'), ram: $('cat-ram'), storage: $('cat-storage'),
     min: $('cat-min'), max: $('cat-max'), sale: $('cat-sale'), sort: $('cat-sort'),
@@ -112,7 +140,7 @@
   function init(d) {
     var list = (d && d.products) || [];
     if (!list.length) throw 0;
-    all = list.map(function (p, i) { p.i = i; p.sp = specs(p.title || ''); return p; });
+    all = list.map(function (p, i) { p.i = i; p.brand = brandFromTitle(p.title, p.brand); p.sp = specs(p.title || ''); return p; });
     fillSelect(el.brand, all.map(function (p) { return p.brand; }), 'All brands');
     fillSelect(el.ram, all.map(function (p) { return p.sp.ram; }), 'Any memory', function (a, b) { return toGB(a) - toGB(b); });
     fillSelect(el.storage, all.map(function (p) { return p.sp.storage; }), 'Any storage', function (a, b) { return toGB(a) - toGB(b); });
