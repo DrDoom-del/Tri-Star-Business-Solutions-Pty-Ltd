@@ -1,0 +1,15 @@
+/* Category pages (laptops.html etc.): filter bar. Cards reuse specials.css styles. */
+.cat-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px;padding:16px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.cat-filters label{display:flex;flex-direction:column;gap:4px;font:700 .72rem Manrope,system-ui,sans-serif;color:#2b3a52;text-transform:uppercase;letter-spacing:.04em}
+.cat-filters input[type=search],.cat-filters input[type=number],.cat-filters select{width:100%;padding:9px 10px;border-radius:10px;border:1px solid #c9d4e4;background:#fff;color:#0b1c35;font:600 .9rem Manrope,system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.cat-filters input:focus-visible,.cat-filters select:focus-visible,.cat-check input:focus-visible{outline:3px solid #0759b8;outline-offset:2px}
+.cat-wide{grid-column:span 2}
+.cat-check{flex-direction:row!important;align-items:center;gap:8px!important;text-transform:none!important;letter-spacing:0!important;font-size:.85rem!important}
+.cat-check input{width:18px;height:18px}
+.cat-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.cat-count{font:700 .85rem Manrope,system-ui,sans-serif;color:#2b3a52}
+.cat-reset{appearance:none;border:1px solid #c9d4e4;background:#fff;color:#1450b8;font:700 .8rem Manrope,system-ui,sans-serif;padding:7px 14px;border-radius:99px;cursor:pointer}
+.cat-reset:hover{border-color:#1450b8}
+.cat-more{margin:22px auto 0;display:block}
+.cat-more[hidden]{display:none}
+@media(max-width:560px){.cat-wide{grid-column:auto}}
