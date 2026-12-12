@@ -1,0 +1,42 @@
+name: Update Deals and Categories (v2)
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: deals-update
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Update Best Tech Deals
+        continue-on-error: true
+        run: node tools/firstshop-sync/specials-sync.js
+      - name: Update category pages
+        continue-on-error: true
+        run: node tools/firstshop-sync/catalog-sync.js
+      - name: Save updated files
+        run: |
+          git config user.name "best-deals-bot"
+          git config user.email "best-deals-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git commit -m "Update deals and category pages"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash && git push; then
+              echo "Saved"
+              exit 0
+            fi
+            echo "Save failed, trying again ($i of 5)"
+            sleep 5
+          done
+          exit 1
