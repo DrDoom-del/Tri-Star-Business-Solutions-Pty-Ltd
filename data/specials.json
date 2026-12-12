@@ -1,120 +1,158 @@
 {
- "generatedAt": "2026-12-12T04:45:19.316Z",
- "source": "sample file",
- "topSaving": 5100,
+ "generatedAt": "2026-12-12T05:45:14.685Z",
+ "source": "https://www.firstshop.co.za",
+ "topSaving": 35500,
  "items": [
   {
-   "id": "1007",
-   "title": "Dell Pro 16 16-inch FHD+ AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Pro",
-   "brand": "Dell",
-   "url": "https://www.firstshop.co.za/products/dell-pro-16-16-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-pro-327325",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/bto107-pc16250-windows-laptops-1231407177.png?v=1775558743&width=460",
-   "price": 29999,
-   "was": 35099,
-   "saving": 5100,
-   "pct": 15,
+   "id": "14773123613039",
+   "title": "Yealink MeetingBoard 75 Pro Video Conferencing System MB75Pro-A02",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/yealink-meetingboard-75-pro-video-conferencing-system-mb75pro-a02-333492",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/1203626-large-format-displays-1183998591.jpg?v=1754932878&width=460",
+   "price": 91499,
+   "was": 126999,
+   "saving": 35500,
+   "pct": 28,
    "inStock": true,
-   "category": "laptops",
+   "category": "tv-audio",
    "specs": {
-    "cpu": "Intel Core Ultra 7 255U",
-    "ram": "16GB",
-    "storage": "512GB",
-    "screen": "16"
-   }
-  },
-  {
-   "id": "1016",
-   "title": "Lenovo LOQ 15IRX10 15.6-inch FHD Laptop - Intel Core i7-14700HX 1TB SSD 16GB SSD RTX 5050 Win 11 Home",
-   "brand": "Lenovo",
-   "url": "https://www.firstshop.co.za/products/lenovo-loq-15irx10-15-6-inch-fhd-laptop-intel-core-i7-14700hx-1tb-ssd-16gb-ssd-rtx-5050-win-11-home-389011",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/83je003psa-gaming-laptops-1238495849.jpg?v=1778834329&width=460",
-   "price": 28999,
-   "was": 33999,
-   "saving": 5000,
-   "pct": 15,
-   "inStock": true,
-   "category": "laptops",
-   "specs": {
-    "cpu": "Intel Core i7-14700HX",
+    "cpu": "",
     "ram": "",
+    "storage": "",
+    "screen": ""
+   }
+  },
+  {
+   "id": "14767510618479",
+   "title": "Yealink MeetingBoard Pro 65-inch 4K UHD Wi-Fi Touchscreen Android LCD Interactive Flat Panel 1203670",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/yealink-meetingboard-pro-65-inch-4k-uhd-wi-fi-touchscreen-android-lcd-interactive-flat-panel-1203670-334841",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/1203670-large-format-displays-1182455551.jpg?v=1753953795&width=460",
+   "price": 70499,
+   "was": 103499,
+   "saving": 33000,
+   "pct": 32,
+   "inStock": true,
+   "category": "tv-audio",
+   "specs": {
+    "cpu": "",
+    "ram": "",
+    "storage": "",
+    "screen": "65"
+   }
+  },
+  {
+   "id": "14929798168943",
+   "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 7 268V 1TB SSD 32GB RAM Win 11 Pro Platinum",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-7-268v-1tb-ssd-32gb-ram-win-11-pro-platinum-386428",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21520-windows-laptops-1231455489.jpg?v=1775594395&width=460",
+   "price": 38499,
+   "was": 56999,
+   "saving": 18500,
+   "pct": 32,
+   "inStock": true,
+   "category": "laptops",
+   "specs": {
+    "cpu": "Intel Core Ultra 7 268V",
+    "ram": "32GB",
     "storage": "1TB",
-    "screen": "15.6"
+    "screen": "15"
    }
   },
   {
-   "id": "1011",
-   "title": "ASUS ExpertBook B3 B3605CCA 16-inch WUXGA Laptop - Intel Core Ultra 5 125H 512GB SSD 8GB RAM Win 11 Pro",
-   "brand": "ASUS",
-   "url": "https://www.firstshop.co.za/products/asus-expertbook-b3-b3605cca-16-inch-wuxga-laptop-intel-core-ultra-5-125h-512gb-ssd-8gb-ram-win-11-pro-376929",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/90nx08n1-m00b90-windows-laptops-1210545970.jpg?v=1765270628&width=460",
-   "price": 19999,
-   "was": 24599,
-   "saving": 4600,
-   "pct": 19,
+   "id": "14788091347311",
+   "title": "Dell 16 Premium 16.3-inch 4K AI Laptop - Intel Core Ultra 9 285H 1TB SSD 32GB RAM RTX 5060 Win 11 Pro",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/dell-16-premium-16-3-inch-4k-ai-laptop-intel-core-ultra-9-285h-1tb-ssd-32gb-ram-rtx-5060-win-11-pro-371809",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/da16250-arlh-008-windows-laptops-1192187596.jpg?v=1757501939&width=460",
+   "price": 98999,
+   "was": 115699,
+   "saving": 16700,
+   "pct": 14,
+   "inStock": true,
+   "category": "computers-tablets",
+   "specs": {
+    "cpu": "Intel Core Ultra 9 285H",
+    "ram": "32GB",
+    "storage": "1TB",
+    "screen": "16.3"
+   }
+  },
+  {
+   "id": "14759139246447",
+   "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335061",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22725-windows-laptops-1178675540.jpg?v=1752770958&width=460",
+   "price": 34999,
+   "was": 50799,
+   "saving": 15800,
+   "pct": 31,
    "inStock": true,
    "category": "laptops",
    "specs": {
-    "cpu": "Intel Core Ultra 5 125H",
-    "ram": "8GB",
+    "cpu": "Intel Core Ultra 5 238V",
+    "ram": "32GB",
     "storage": "512GB",
-    "screen": "16"
+    "screen": "15"
    }
   },
   {
-   "id": "1014",
-   "title": "Lenovo IdeaPad Slim 3 15IWC11 15.3-inch WUXGA AI Laptop - Intel Core 7 350 512GB SSD 16GB RAM Win 11 Home",
-   "brand": "Lenovo",
-   "url": "https://www.firstshop.co.za/products/lenovo-ideapad-slim-3-15iwc11-15-3-inch-wuxga-ai-laptop-intel-core-7-350-512gb-ssd-16gb-ram-win-11-home-398935",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/83rr00cwsa-windows-laptops-1264184216.jpg?v=1792751736&width=460",
-   "price": 18999,
-   "was": 22999,
-   "saving": 4000,
-   "pct": 17,
+   "id": "14759308788079",
+   "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 7 268V 256GB SSD 32GB RAM Win 11 Pro Platinum",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-7-268v-256gb-ssd-32gb-ram-win-11-pro-platinum-335053",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21118-windows-laptops-1178711443.jpg?v=1752785716&width=460",
+   "price": 29799,
+   "was": 43899,
+   "saving": 14100,
+   "pct": 32,
    "inStock": true,
-   "category": "laptops",
+   "category": "computers-tablets",
    "specs": {
-    "cpu": "Intel Core 7 350",
+    "cpu": "Intel Core Ultra 7 268V",
+    "ram": "32GB",
+    "storage": "256GB",
+    "screen": "13.8"
+   }
+  },
+  {
+   "id": "14759294075247",
+   "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335058",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22233-windows-laptops-1178711457.jpg?v=1752785957&width=460",
+   "price": 33499,
+   "was": 44399,
+   "saving": 10900,
+   "pct": 25,
+   "inStock": true,
+   "category": "top-deals",
+   "specs": {
+    "cpu": "Intel Core Ultra 5 238V",
+    "ram": "32GB",
+    "storage": "512GB",
+    "screen": "13.8"
+   }
+  },
+  {
+   "id": "14866728026479",
+   "title": "Microsoft Surface 7 15-Inch PixelSense AI Laptop - Intel Core Ultra 5 236V 256GB SSD 16GB RAM Win 11 Pro Platinum",
+   "brand": "FirstShop",
+   "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-5-236v-256gb-ssd-16gb-ram-win-11-pro-platinum-377456",
+   "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21319-windows-laptops-1215315591.jpg?v=1767797085&width=460",
+   "price": 27999,
+   "was": 38499,
+   "saving": 10500,
+   "pct": 27,
+   "inStock": true,
+   "category": "top-deals",
+   "specs": {
+    "cpu": "Intel Core Ultra 5 236V",
     "ram": "16GB",
-    "storage": "512GB",
-    "screen": "15.3"
-   }
-  },
-  {
-   "id": "1001",
-   "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 5 120U 512GB SSD 8GB RAM Win 11 Pro Silver",
-   "brand": "HP",
-   "url": "https://www.firstshop.co.za/products/hp-250r-g10-15-6-inch-fhd-laptop-intel-core-5-120u-512gb-ssd-8gb-ram-win-11-pro-silver-372255",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/c78e7at-windows-laptops-1193263899.jpg?v=1758113474&width=460",
-   "price": 14799,
-   "was": 18599,
-   "saving": 3800,
-   "pct": 20,
-   "inStock": true,
-   "category": "laptops",
-   "specs": {
-    "cpu": "Intel Core 5 120U",
-    "ram": "8GB",
-    "storage": "512GB",
-    "screen": "15.6"
-   }
-  },
-  {
-   "id": "1004",
-   "title": "HP 15-fc0048ni 15.6-inch FHD Laptop - AMD Ryzen 7 7730U 512GB SSD 8GB RAM Win 11 Home Natural Silver",
-   "brand": "HP",
-   "url": "https://www.firstshop.co.za/products/hp-15-fc0048ni-15-6-inch-fhd-laptop-amd-ryzen-7-7730u-512gb-ssd-8gb-ram-win-11-home-natural-silver-393977",
-   "image": "https://www.firstshop.co.za/cdn/shop/files/d67r4ea-windows-laptops-1245088747.jpg?v=1781788127&width=460",
-   "price": 13999,
-   "was": 17399,
-   "saving": 3400,
-   "pct": 20,
-   "inStock": true,
-   "category": "laptops",
-   "specs": {
-    "cpu": "AMD Ryzen 7 7730U",
-    "ram": "8GB",
-    "storage": "512GB",
-    "screen": "15.6"
+    "storage": "256GB",
+    "screen": "15"
    }
   }
  ],
@@ -126,117 +164,547 @@
    "icon": "💻",
    "items": [
     {
-     "id": "1011",
-     "title": "ASUS ExpertBook B3 B3605CCA 16-inch WUXGA Laptop - Intel Core Ultra 5 125H 512GB SSD 8GB RAM Win 11 Pro",
-     "brand": "ASUS",
-     "url": "https://www.firstshop.co.za/products/asus-expertbook-b3-b3605cca-16-inch-wuxga-laptop-intel-core-ultra-5-125h-512gb-ssd-8gb-ram-win-11-pro-376929",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/90nx08n1-m00b90-windows-laptops-1210545970.jpg?v=1765270628&width=460",
-     "price": 19999,
-     "was": 24599,
-     "saving": 4600,
-     "pct": 19,
+     "id": "14929798168943",
+     "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 7 268V 1TB SSD 32GB RAM Win 11 Pro Platinum",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-7-268v-1tb-ssd-32gb-ram-win-11-pro-platinum-386428",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21520-windows-laptops-1231455489.jpg?v=1775594395&width=460",
+     "price": 38499,
+     "was": 56999,
+     "saving": 18500,
+     "pct": 32,
      "inStock": true,
      "category": "laptops",
      "specs": {
-      "cpu": "Intel Core Ultra 5 125H",
-      "ram": "8GB",
-      "storage": "512GB",
-      "screen": "16"
-     }
-    },
-    {
-     "id": "1001",
-     "title": "HP 250R G10 15.6-inch FHD Laptop - Intel Core 5 120U 512GB SSD 8GB RAM Win 11 Pro Silver",
-     "brand": "HP",
-     "url": "https://www.firstshop.co.za/products/hp-250r-g10-15-6-inch-fhd-laptop-intel-core-5-120u-512gb-ssd-8gb-ram-win-11-pro-silver-372255",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/c78e7at-windows-laptops-1193263899.jpg?v=1758113474&width=460",
-     "price": 14799,
-     "was": 18599,
-     "saving": 3800,
-     "pct": 20,
-     "inStock": true,
-     "category": "laptops",
-     "specs": {
-      "cpu": "Intel Core 5 120U",
-      "ram": "8GB",
-      "storage": "512GB",
-      "screen": "15.6"
-     }
-    },
-    {
-     "id": "1004",
-     "title": "HP 15-fc0048ni 15.6-inch FHD Laptop - AMD Ryzen 7 7730U 512GB SSD 8GB RAM Win 11 Home Natural Silver",
-     "brand": "HP",
-     "url": "https://www.firstshop.co.za/products/hp-15-fc0048ni-15-6-inch-fhd-laptop-amd-ryzen-7-7730u-512gb-ssd-8gb-ram-win-11-home-natural-silver-393977",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/d67r4ea-windows-laptops-1245088747.jpg?v=1781788127&width=460",
-     "price": 13999,
-     "was": 17399,
-     "saving": 3400,
-     "pct": 20,
-     "inStock": true,
-     "category": "laptops",
-     "specs": {
-      "cpu": "AMD Ryzen 7 7730U",
-      "ram": "8GB",
-      "storage": "512GB",
-      "screen": "15.6"
-     }
-    },
-    {
-     "id": "1007",
-     "title": "Dell Pro 16 16-inch FHD+ AI Laptop - Intel Core Ultra 7 255U 512GB SSD 16GB RAM Win 11 Pro",
-     "brand": "Dell",
-     "url": "https://www.firstshop.co.za/products/dell-pro-16-16-inch-fhd-ai-laptop-intel-core-ultra-7-255u-512gb-ssd-16gb-ram-win-11-pro-327325",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/bto107-pc16250-windows-laptops-1231407177.png?v=1775558743&width=460",
-     "price": 29999,
-     "was": 35099,
-     "saving": 5100,
-     "pct": 15,
-     "inStock": true,
-     "category": "laptops",
-     "specs": {
-      "cpu": "Intel Core Ultra 7 255U",
-      "ram": "16GB",
-      "storage": "512GB",
-      "screen": "16"
-     }
-    },
-    {
-     "id": "1014",
-     "title": "Lenovo IdeaPad Slim 3 15IWC11 15.3-inch WUXGA AI Laptop - Intel Core 7 350 512GB SSD 16GB RAM Win 11 Home",
-     "brand": "Lenovo",
-     "url": "https://www.firstshop.co.za/products/lenovo-ideapad-slim-3-15iwc11-15-3-inch-wuxga-ai-laptop-intel-core-7-350-512gb-ssd-16gb-ram-win-11-home-398935",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/83rr00cwsa-windows-laptops-1264184216.jpg?v=1792751736&width=460",
-     "price": 18999,
-     "was": 22999,
-     "saving": 4000,
-     "pct": 17,
-     "inStock": true,
-     "category": "laptops",
-     "specs": {
-      "cpu": "Intel Core 7 350",
-      "ram": "16GB",
-      "storage": "512GB",
-      "screen": "15.3"
-     }
-    },
-    {
-     "id": "1016",
-     "title": "Lenovo LOQ 15IRX10 15.6-inch FHD Laptop - Intel Core i7-14700HX 1TB SSD 16GB SSD RTX 5050 Win 11 Home",
-     "brand": "Lenovo",
-     "url": "https://www.firstshop.co.za/products/lenovo-loq-15irx10-15-6-inch-fhd-laptop-intel-core-i7-14700hx-1tb-ssd-16gb-ssd-rtx-5050-win-11-home-389011",
-     "image": "https://www.firstshop.co.za/cdn/shop/files/83je003psa-gaming-laptops-1238495849.jpg?v=1778834329&width=460",
-     "price": 28999,
-     "was": 33999,
-     "saving": 5000,
-     "pct": 15,
-     "inStock": true,
-     "category": "laptops",
-     "specs": {
-      "cpu": "Intel Core i7-14700HX",
-      "ram": "",
+      "cpu": "Intel Core Ultra 7 268V",
+      "ram": "32GB",
       "storage": "1TB",
-      "screen": "15.6"
+      "screen": "15"
+     }
+    },
+    {
+     "id": "14759139246447",
+     "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335061",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22725-windows-laptops-1178675540.jpg?v=1752770958&width=460",
+     "price": 34999,
+     "was": 50799,
+     "saving": 15800,
+     "pct": 31,
+     "inStock": true,
+     "category": "laptops",
+     "specs": {
+      "cpu": "Intel Core Ultra 5 238V",
+      "ram": "32GB",
+      "storage": "512GB",
+      "screen": "15"
+     }
+    }
+   ]
+  },
+  {
+   "id": "computers-tablets",
+   "name": "Computers & Tablets",
+   "collection": "computers-tablets",
+   "icon": "🖥️",
+   "items": [
+    {
+     "id": "14759308788079",
+     "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 7 268V 256GB SSD 32GB RAM Win 11 Pro Platinum",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-7-268v-256gb-ssd-32gb-ram-win-11-pro-platinum-335053",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21118-windows-laptops-1178711443.jpg?v=1752785716&width=460",
+     "price": 29799,
+     "was": 43899,
+     "saving": 14100,
+     "pct": 32,
+     "inStock": true,
+     "category": "computers-tablets",
+     "specs": {
+      "cpu": "Intel Core Ultra 7 268V",
+      "ram": "32GB",
+      "storage": "256GB",
+      "screen": "13.8"
+     }
+    },
+    {
+     "id": "14788091347311",
+     "title": "Dell 16 Premium 16.3-inch 4K AI Laptop - Intel Core Ultra 9 285H 1TB SSD 32GB RAM RTX 5060 Win 11 Pro",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/dell-16-premium-16-3-inch-4k-ai-laptop-intel-core-ultra-9-285h-1tb-ssd-32gb-ram-rtx-5060-win-11-pro-371809",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/da16250-arlh-008-windows-laptops-1192187596.jpg?v=1757501939&width=460",
+     "price": 98999,
+     "was": 115699,
+     "saving": 16700,
+     "pct": 14,
+     "inStock": true,
+     "category": "computers-tablets",
+     "specs": {
+      "cpu": "Intel Core Ultra 9 285H",
+      "ram": "32GB",
+      "storage": "1TB",
+      "screen": "16.3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "monitors",
+   "name": "Monitors",
+   "collection": "monitors",
+   "icon": "🖥️",
+   "items": [
+    {
+     "id": "14849025868143",
+     "title": "Dell 24 Plus S2425HSM 23.8-inch 1920 x 1080p FHD 16:9 144Hz 1ms LED IPS Monitor 210-BSZD",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/dell-24-plus-s2425hsm-23-8-inch-1920-x-1080p-fhd-16-9-144hz-1ms-led-ips-monitor-210-bszd-377243",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/210-bszd-monitors-1212000496.jpg?v=1766140976&width=460",
+     "price": 2599,
+     "was": 3699,
+     "saving": 1100,
+     "pct": 30,
+     "inStock": true,
+     "category": "monitors",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": "23.8"
+     }
+    },
+    {
+     "id": "14663203815791",
+     "title": "HP Series 3 Pro 324pv 23.8-inch 1920 x 1080p FHD 16:9 100Hz 5ms LED VA Monitor 9U5C1AS",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/hp-series-3-pro-324pv-23-8-inch-1920-x-1080p-fhd-16-9-100hz-5ms-led-va-monitor-9u5c1as-316592",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/9u5c1as-monitors-59667784892783.jpg?v=1737684462&width=460",
+     "price": 2099,
+     "was": 2999,
+     "saving": 900,
+     "pct": 30,
+     "inStock": true,
+     "category": "monitors",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": "23.8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "printers",
+   "name": "Printers & Ink",
+   "collection": "printers-ink-toner",
+   "icon": "🖨️",
+   "items": [
+    {
+     "id": "7194162921636",
+     "title": "HP DeskJet 2320 All-in-One Printer 7WN42B",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/hp-deskjet-2320-all-in-one-printer-7wn42b-139537",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/7wn42b-multifunctional-printers-32811430052004.png?v=1642506624&width=460",
+     "price": 580,
+     "was": 800,
+     "saving": 220,
+     "pct": 28,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "5855294914724",
+     "title": "HP Color Laser 179fnw A4 Multifunction Colour Business Printer 4ZB97A",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/hp-color-laser-179fnw-a4-multifunction-colour-business-printer-4zb97a-86782",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/4zb97a-multifunctional-printers-20566960472228.png?v=1631050014&width=460",
+     "price": 6999,
+     "was": 8799,
+     "saving": 1800,
+     "pct": 20,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "name": "PC Parts",
+   "collection": "parts-components",
+   "icon": "🧩",
+   "items": [
+    {
+     "id": "14709334475119",
+     "title": "Dato DDR4-PC3200-8GB-L SO-DIMM Memory Module 8GB DDR4 3200MHz",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/dato-ddr4-pc3200-8gb-l-so-dimm-memory-module-8gb-ddr4-3200mhz-326135",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ddr4-pc3200-8gb-l-memory-1160881656.jpg?v=1746449590&width=460",
+     "price": 1150,
+     "was": 1399,
+     "saving": 249,
+     "pct": 18,
+     "inStock": true,
+     "category": "parts",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14698267607407",
+     "title": "ADATA AD5S560016G-S ECC SO-DIMM Memory Module 16GB 1 x 16GB 5600MHz DDR5",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/adata-ad5s560016g-s-ecc-so-dimm-memory-module-16gb-1-x-16gb-5600mhz-ddr5-324752",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ad5s560016g-s-memory-1153780265.jpg?v=1743617944&width=460",
+     "price": 5799,
+     "was": 6899,
+     "saving": 1100,
+     "pct": 16,
+     "inStock": true,
+     "category": "parts",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "name": "Storage",
+   "collection": "drives-storage",
+   "icon": "💾",
+   "items": [
+    {
+     "id": "7435197415588",
+     "title": "Dell 400-BLLF 3.5-inch 4TB Serial ATA III Internal Hard Drive",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/dell-400-bllf-3-5-inch-4tb-serial-ata-iii-internal-hard-drive-158311",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/400-bllf-internal-hard-drives-1167022438.jpg?v=1747320555&width=460",
+     "price": 8799,
+     "was": 10299,
+     "saving": 1500,
+     "pct": 15,
+     "inStock": true,
+     "category": "storage",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": "3.5"
+     }
+    },
+    {
+     "id": "6870685548708",
+     "title": "LaCie d2 Professional 16TB Black External Hard Drive STHA16000800",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/lacie-d2-professional-16tb-black-external-hard-drive-stha16000800-123410",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/stha16000800-external-hard-drives-30375730315428.png?v=1631391294&width=460",
+     "price": 14999,
+     "was": 16999,
+     "saving": 2000,
+     "pct": 12,
+     "inStock": true,
+     "category": "storage",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "networking",
+   "name": "WiFi & Networking",
+   "collection": "wifi-networking",
+   "icon": "📶",
+   "items": [
+    {
+     "id": "8460150341796",
+     "title": "Ubiquiti UniFi U6 Plus Dual Band WiFi 6 Wireless Access Point",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/ubiquiti-unifi-u6-plus-dual-band-wifi-6-wireless-access-point-184295",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/u6-wireless-access-points-44441769967780.png?v=1711458283&width=460",
+     "price": 1999,
+     "was": 2499,
+     "saving": 500,
+     "pct": 20,
+     "inStock": true,
+     "category": "networking",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "5871407562916",
+     "title": "Tenda AC8 Wi-Fi 5 Wireless Router - Dual-band 2.4GHz and 5GHz Gigabit Ethernet Black",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/tenda-ac8-wi-fi-5-wireless-router-dual-band-2-4ghz-and-5ghz-gigabit-ethernet-black-96437",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/ac8-routers-20740505534628.png?v=1630302818&width=460",
+     "price": 450,
+     "was": 550,
+     "saving": 100,
+     "pct": 18,
+     "inStock": true,
+     "category": "networking",
+     "specs": {
+      "cpu": "Dual-band 2.4GHz and 5GHz Gigabit Ethernet Black",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "cctv",
+   "name": "CCTV & Security",
+   "collection": "cctv-security",
+   "icon": "📷",
+   "items": [
+    {
+     "id": "7471482699940",
+     "title": "Hikvision 7700 Pro Series 32-ch AcuSense NVR 4K 1U DS-7732NXI-I4/S",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/hikvision-7700-pro-series-32-ch-acusense-nvr-4k-1u-ds-7732nxi-i4-s-161126",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/ds-7732nxi-i4-s-other-accessories-35143177797796.png?v=1666330321&width=460",
+     "price": 10799,
+     "was": 13199,
+     "saving": 2400,
+     "pct": 18,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14727574782319",
+     "title": "Hikvision 4MP 2.8-12mm DeepinView ANPR Motorized Varifocal Bullet Camera iDS-2CD7A46G2/P-IZHS(2.8-12mm)",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/hikvision-4mp-2-8-12mm-deepinview-anpr-motorized-varifocal-bullet-camera-ids-2cd7a46g2-p-izhs-2-8-12mm-329098",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ids-2cd7a46g2-p-izhs-2-8-12mm-security-cameras-1172885728.jpg?v=1749710954&width=460",
+     "price": 8699,
+     "was": 9999,
+     "saving": 1300,
+     "pct": 13,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "accessories",
+   "name": "Accessories",
+   "collection": "computer-accessories",
+   "icon": "⌨️",
+   "items": [
+    {
+     "id": "14640232333679",
+     "title": "Logitech MX Keys S Combo MX Master 3S MX Keys S Keyboard and Mouse Combo 920-011614",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/logitech-mx-keys-s-combo-mx-master-3s-mx-keys-s-keyboard-and-mouse-combo-920-011614-312697",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/920-011614-keyboards-59486853857647.jpg?v=1732933010&width=460",
+     "price": 3399,
+     "was": 4699,
+     "saving": 1300,
+     "pct": 28,
+     "inStock": true,
+     "category": "accessories",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "5871738847396",
+     "title": "Logitech C922 Pro Stream Webcam Including Tripod 960-001088",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/logitech-c922-pro-stream-webcam-including-tripod-960-001088-100561",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/960-001088-webcams-20742684115108.png?v=1630584344&width=460",
+     "price": 1599,
+     "was": 2049,
+     "saving": 450,
+     "pct": 22,
+     "inStock": true,
+     "category": "accessories",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "software",
+   "name": "Software",
+   "collection": "software",
+   "icon": "💿",
+   "items": [
+    {
+     "id": "7380475478180",
+     "title": "Norton AntiVirus Plus for 1x PC Mac Smartphone or Tablet - Single-user 1-year Subscription Download 21426595",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/norton-antivirus-plus-for-1x-pc-mac-smartphone-or-tablet-single-user-1-year-subscription-download-21426595-153811",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/21426595-antivirus-security-42557238509732.jpg?v=1677592015&width=460",
+     "price": 99,
+     "was": 159,
+     "saving": 60,
+     "pct": 38,
+     "inStock": true,
+     "category": "software",
+     "specs": {
+      "cpu": "Single-user 1-year Subscription Download 21426595",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "7380476395684",
+     "title": "Norton 360 Deluxe for 5x PCs Macs Smartphones or Tablets - Single-user 1-year Subscription Download 21426661",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/norton-360-deluxe-for-5x-pcs-macs-smartphones-or-tablets-single-user-1-year-subscription-download-21426661-153813",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/21426661-antivirus-security-42557244342436.jpg?v=1677592566&width=460",
+     "price": 240,
+     "was": 340,
+     "saving": 100,
+     "pct": 29,
+     "inStock": true,
+     "category": "software",
+     "specs": {
+      "cpu": "Single-user 1-year Subscription Download 21426661",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "tv-audio",
+   "name": "TV, Audio & Video",
+   "collection": "tv-audio-video",
+   "icon": "📺",
+   "items": [
+    {
+     "id": "14773123613039",
+     "title": "Yealink MeetingBoard 75 Pro Video Conferencing System MB75Pro-A02",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/yealink-meetingboard-75-pro-video-conferencing-system-mb75pro-a02-333492",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/1203626-large-format-displays-1183998591.jpg?v=1754932878&width=460",
+     "price": 91499,
+     "was": 126999,
+     "saving": 35500,
+     "pct": 28,
+     "inStock": true,
+     "category": "tv-audio",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14767510618479",
+     "title": "Yealink MeetingBoard Pro 65-inch 4K UHD Wi-Fi Touchscreen Android LCD Interactive Flat Panel 1203670",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/yealink-meetingboard-pro-65-inch-4k-uhd-wi-fi-touchscreen-android-lcd-interactive-flat-panel-1203670-334841",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/1203670-large-format-displays-1182455551.jpg?v=1753953795&width=460",
+     "price": 70499,
+     "was": 103499,
+     "saving": 33000,
+     "pct": 32,
+     "inStock": true,
+     "category": "tv-audio",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": "65"
+     }
+    }
+   ]
+  },
+  {
+   "id": "top-deals",
+   "name": "Top Deals",
+   "collection": "special-deals",
+   "icon": "🔥",
+   "items": [
+    {
+     "id": "14866728026479",
+     "title": "Microsoft Surface 7 15-Inch PixelSense AI Laptop - Intel Core Ultra 5 236V 256GB SSD 16GB RAM Win 11 Pro Platinum",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-5-236v-256gb-ssd-16gb-ram-win-11-pro-platinum-377456",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21319-windows-laptops-1215315591.jpg?v=1767797085&width=460",
+     "price": 27999,
+     "was": 38499,
+     "saving": 10500,
+     "pct": 27,
+     "inStock": true,
+     "category": "top-deals",
+     "specs": {
+      "cpu": "Intel Core Ultra 5 236V",
+      "ram": "16GB",
+      "storage": "256GB",
+      "screen": "15"
+     }
+    },
+    {
+     "id": "14759294075247",
+     "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
+     "brand": "FirstShop",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335058",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22233-windows-laptops-1178711457.jpg?v=1752785957&width=460",
+     "price": 33499,
+     "was": 44399,
+     "saving": 10900,
+     "pct": 25,
+     "inStock": true,
+     "category": "top-deals",
+     "specs": {
+      "cpu": "Intel Core Ultra 5 238V",
+      "ram": "32GB",
+      "storage": "512GB",
+      "screen": "13.8"
      }
     }
    ]
