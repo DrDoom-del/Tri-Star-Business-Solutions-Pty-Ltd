@@ -1,7 +1,7 @@
 name: Daily Best Tech Deals
 on:
   schedule:
-    - cron: '0 4 * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 permissions:
   contents: write
