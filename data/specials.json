@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T02:58:54.328Z",
+ "generatedAt": "2026-12-14T20:15:24.245Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -623,6 +623,25 @@
       "storage": "",
       "screen": ""
      }
+    },
+    {
+     "id": "7268883923108",
+     "title": "Zebra ZD230 Label Printer Direct - Thermal 203 x 203 DPI Wired ZD23042-D0EC00EZ",
+     "brand": "Zebra",
+     "url": "https://www.firstshop.co.za/products/zebra-zd230-label-printer-direct-thermal-203-x-203-dpi-wired-zd23042-d0ec00ez-129812",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/zd23042-d0ec00ez-label-printers-33447472398500.png?v=1649080416&width=460",
+     "price": 6199,
+     "was": 7039,
+     "saving": 840,
+     "pct": 12,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "Thermal 203 x 203 DPI Wired ZD23042-D0EC00EZ",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
     }
    ]
   },
@@ -934,14 +953,14 @@
      }
     },
     {
-     "id": "5867723161764",
-     "title": "TP-Link EAP115 Wireless Access Point 300 Mbit/s Power over Ethernet (PoE) White",
+     "id": "14623391252847",
+     "title": "TP-Link Deco X50(1-pack) AX3000 Whole Home Mesh Wi-Fi 6 System",
      "brand": "TP-Link",
-     "url": "https://www.firstshop.co.za/products/tp-link-eap115-wireless-access-point-300-mbit-s-power-over-ethernet-poe-white-96657",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/eap115-wireless-access-points-20698409566372.png?v=1630323349&width=460",
-     "price": 450,
-     "was": 530,
-     "saving": 80,
+     "url": "https://www.firstshop.co.za/products/tp-link-deco-x50-1-pack-ax3000-whole-home-mesh-wi-fi-6-system-309177",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/deco-x50-1-pack-wireless-access-points-52908096749935.jpg?v=1728446323&width=460",
+     "price": 1699,
+     "was": 1999,
+     "saving": 300,
      "pct": 15,
      "inStock": true,
      "category": "networking",
@@ -953,15 +972,15 @@
      }
     },
     {
-     "id": "6850854387876",
-     "title": "TP-Link TL-SG1024D 24-port GbE Unmanaged Desktop/Rackmount Network Switch",
+     "id": "5867723161764",
+     "title": "TP-Link EAP115 Wireless Access Point 300 Mbit/s Power over Ethernet (PoE) White",
      "brand": "TP-Link",
-     "url": "https://www.firstshop.co.za/products/tp-link-tl-sg1024d-24-port-gbe-unmanaged-desktop-rackmount-network-switch-114294",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/tl-sg1024d-switches-30238019059876.png?v=1631735085&width=460",
-     "price": 1550,
-     "was": 1799,
-     "saving": 249,
-     "pct": 14,
+     "url": "https://www.firstshop.co.za/products/tp-link-eap115-wireless-access-point-300-mbit-s-power-over-ethernet-poe-white-96657",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/eap115-wireless-access-points-20698409566372.png?v=1630323349&width=460",
+     "price": 450,
+     "was": 530,
+     "saving": 80,
+     "pct": 15,
      "inStock": true,
      "category": "networking",
      "specs": {
@@ -1018,15 +1037,15 @@
      }
     },
     {
-     "id": "14727574782319",
-     "title": "Hikvision 4MP 2.8-12mm DeepinView ANPR Motorized Varifocal Bullet Camera iDS-2CD7A46G2/P-IZHS(2.8-12mm)",
+     "id": "8398749204644",
+     "title": "Hikvision 7600 Pro Series 16-ch AcuSense 4K 1U NVR DS-7616NXI-K2",
      "brand": "Hikvision",
-     "url": "https://www.firstshop.co.za/products/hikvision-4mp-2-8-12mm-deepinview-anpr-motorized-varifocal-bullet-camera-ids-2cd7a46g2-p-izhs-2-8-12mm-329098",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ids-2cd7a46g2-p-izhs-2-8-12mm-security-cameras-1172885728.jpg?v=1749710954&width=460",
-     "price": 8699,
-     "was": 9999,
-     "saving": 1300,
-     "pct": 13,
+     "url": "https://www.firstshop.co.za/products/hikvision-7600-pro-series-16-ch-acusense-4k-1u-nvr-ds-7616nxi-k2-181951",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ds-7616nxi-k2-other-accessories-44120973770916.png?v=1708009124&width=460",
+     "price": 2999,
+     "was": 3599,
+     "saving": 600,
+     "pct": 17,
      "inStock": true,
      "category": "cctv",
      "specs": {
@@ -1582,11 +1601,11 @@
      }
     },
     {
-     "id": "5871697789092",
-     "title": "Logitech G920 Driving Force Racing Steering Wheel for Xbox One and PC 941-000123",
-     "brand": "Logitech",
-     "url": "https://www.firstshop.co.za/products/logitech-g920-driving-force-racing-steering-wheel-for-xbox-one-and-pc-941-000123-101752",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/941-000123-game-controllers-20742475776164.png?v=1630570492&width=460",
+     "id": "15431054721391",
+     "title": "Epson EcoTank Business L5396 A4 Multifunction Colour Inkjet Printer C11CL59406",
+     "brand": "Epson",
+     "url": "https://www.firstshop.co.za/products/epson-ecotank-business-l5396-a4-multifunction-colour-inkjet-printer-c11cl59406-408540",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/c11cl59406-multifunction-printers-1263107674.jpg?v=1792161629&width=460",
      "price": 4999,
      "was": 6999,
      "saving": 2000,
