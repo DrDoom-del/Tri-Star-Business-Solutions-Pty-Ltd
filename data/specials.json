@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:57:32.475Z",
+ "generatedAt": "2026-12-17T10:45:27.639Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -305,6 +305,25 @@
      }
     },
     {
+     "id": "14929798037871",
+     "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 7 266V 256GB SSD 16GB RAM Win 11 Pro Platinum",
+     "brand": "Microsoft",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-7-266v-256gb-ssd-16gb-ram-win-11-pro-platinum-386427",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21419-windows-laptops-1231455496.jpg?v=1775594454&width=460",
+     "price": 30499,
+     "was": 42999,
+     "saving": 12500,
+     "pct": 29,
+     "inStock": true,
+     "category": "computers-tablets",
+     "specs": {
+      "cpu": "Intel Core Ultra 7 266V",
+      "ram": "16GB",
+      "storage": "256GB",
+      "screen": "15"
+     }
+    },
+    {
      "id": "14788091347311",
      "title": "Dell 16 Premium 16.3-inch 4K AI Laptop - Intel Core Ultra 9 285H 1TB SSD 32GB RAM RTX 5060 Win 11 Pro",
      "brand": "Dell",
@@ -321,25 +340,6 @@
       "ram": "32GB",
       "storage": "1TB",
       "screen": "16.3"
-     }
-    },
-    {
-     "id": "14759294075247",
-     "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
-     "brand": "Microsoft",
-     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335058",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22233-windows-laptops-1178711457.jpg?v=1752785957&width=460",
-     "price": 33499,
-     "was": 44399,
-     "saving": 10900,
-     "pct": 25,
-     "inStock": true,
-     "category": "computers-tablets",
-     "specs": {
-      "cpu": "Intel Core Ultra 5 238V",
-      "ram": "32GB",
-      "storage": "512GB",
-      "screen": "13.8"
      }
     },
     {
@@ -407,6 +407,25 @@
    "collection": "monitors",
    "icon": "🖥️",
    "items": [
+    {
+     "id": "14968386552175",
+     "title": "ASUS ZenScreen MB16FC 16-inch 1920 x 1200p WUXGA 16:10 75Hz 5ms LED IPS Portable Monitor 90LM0CB1-B01N71",
+     "brand": "ASUS",
+     "url": "https://www.firstshop.co.za/products/asus-zenscreen-mb16fc-16-inch-1920-x-1200p-wuxga-16-10-75hz-5ms-led-ips-portable-monitor-90lm0cb1-b01n71-389438",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/90lm0cb1-b01n71-monitors-1240143796.jpg?v=1779446479&width=460",
+     "price": 2150,
+     "was": 3199,
+     "saving": 1049,
+     "pct": 33,
+     "inStock": true,
+     "category": "monitors",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": "16"
+     }
+    },
     {
      "id": "14849025868143",
      "title": "Dell 24 Plus S2425HSM 23.8-inch 1920 x 1080p FHD 16:9 144Hz 1ms LED IPS Monitor 210-BSZD",
@@ -500,25 +519,6 @@
       "ram": "",
       "storage": "",
       "screen": "19.5"
-     }
-    },
-    {
-     "id": "14968386552175",
-     "title": "ASUS ZenScreen MB16FC 16-inch 1920 x 1200p WUXGA 16:10 75Hz 5ms LED IPS Portable Monitor 90LM0CB1-B01N71",
-     "brand": "ASUS",
-     "url": "https://www.firstshop.co.za/products/asus-zenscreen-mb16fc-16-inch-1920-x-1200p-wuxga-16-10-75hz-5ms-led-ips-portable-monitor-90lm0cb1-b01n71-389438",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/90lm0cb1-b01n71-monitors-1240143796.jpg?v=1779446479&width=460",
-     "price": 2850,
-     "was": 3199,
-     "saving": 349,
-     "pct": 11,
-     "inStock": true,
-     "category": "monitors",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": "16"
      }
     }
    ]
@@ -1002,6 +1002,128 @@
      "pct": 13,
      "inStock": true,
      "category": "networking",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "cctv",
+   "name": "CCTV & Security",
+   "collection": "cctv-security",
+   "icon": "📷",
+   "items": [
+    {
+     "id": "7471482699940",
+     "title": "Hikvision 7700 Pro Series 32-ch AcuSense NVR 4K 1U DS-7732NXI-I4/S",
+     "brand": "Hikvision",
+     "url": "https://www.firstshop.co.za/products/hikvision-7700-pro-series-32-ch-acusense-nvr-4k-1u-ds-7732nxi-i4-s-161126",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/ds-7732nxi-i4-s-other-accessories-35143177797796.png?v=1666330321&width=460",
+     "price": 11199,
+     "was": 13199,
+     "saving": 2000,
+     "pct": 15,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14727574782319",
+     "title": "Hikvision 4MP 2.8-12mm DeepinView ANPR Motorized Varifocal Bullet Camera iDS-2CD7A46G2/P-IZHS(2.8-12mm)",
+     "brand": "Hikvision",
+     "url": "https://www.firstshop.co.za/products/hikvision-4mp-2-8-12mm-deepinview-anpr-motorized-varifocal-bullet-camera-ids-2cd7a46g2-p-izhs-2-8-12mm-329098",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ids-2cd7a46g2-p-izhs-2-8-12mm-security-cameras-1172885728.jpg?v=1749710954&width=460",
+     "price": 8699,
+     "was": 9999,
+     "saving": 1300,
+     "pct": 13,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14986524590447",
+     "title": "Dahua DHI-NVR5216-EI2 WizSense 16-channel 1U 2HDDs NVR",
+     "brand": "Dahua",
+     "url": "https://www.firstshop.co.za/products/dahua-dhi-nvr5216-ei2-wizsense-16-channel-1u-2hdds-nvr-393709",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/dhi-nvr5216-ei2-security-dvr-nvr-kits-1242883773.jpg?v=1780676672&width=460",
+     "price": 7599,
+     "was": 8699,
+     "saving": 1100,
+     "pct": 13,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14916359127407",
+     "title": "Dahua XVR5108HS-I3/T WizSense 8-channel Penta-brid Compact 1U 1 HDD DVR",
+     "brand": "Dahua",
+     "url": "https://www.firstshop.co.za/products/dahua-xvr5108hs-i3-t-wizsense-8-channel-penta-brid-compact-1u-1-hdd-dvr-385825",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/1-0-01-01-16817-security-dvr-nvr-kits-1229101026.jpg?v=1774429346&width=460",
+     "price": 2399,
+     "was": 2799,
+     "saving": 400,
+     "pct": 14,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "8255940231332",
+     "title": "TP-Link Tapo TC65 Outdoor Security Wi-Fi Camera",
+     "brand": "TP-Link",
+     "url": "https://www.firstshop.co.za/products/tp-link-tapo-tc65-outdoor-security-wi-fi-camera-174159",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/tc65-other-accessories-43320501862564.png?v=1696517931&width=460",
+     "price": 799,
+     "was": 900,
+     "saving": 101,
+     "pct": 11,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14623390630255",
+     "title": "TP-Link Tapo C410 KIT(1-pack) 2K Solar-Powered Security Camera Kit",
+     "brand": "TP-Link",
+     "url": "https://www.firstshop.co.za/products/tp-link-tapo-c410-kit-1-pack-2k-solar-powered-security-camera-kit-309169",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/tapo-c410-kit-1-pack-security-cameras-52908079382895.jpg?v=1728446145&width=460",
+     "price": 1299,
+     "was": 1450,
+     "saving": 151,
+     "pct": 10,
+     "inStock": true,
+     "category": "cctv",
      "specs": {
       "cpu": "",
       "ram": "",
