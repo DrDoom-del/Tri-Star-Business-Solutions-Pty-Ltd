@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T10:45:27.639Z",
+ "generatedAt": "2026-12-17T17:28:01.778Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -305,25 +305,6 @@
      }
     },
     {
-     "id": "14929798037871",
-     "title": "Microsoft Surface 7 15-inch PixelSense AI Laptop - Intel Core Ultra 7 266V 256GB SSD 16GB RAM Win 11 Pro Platinum",
-     "brand": "Microsoft",
-     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-15-inch-pixelsense-ai-laptop-intel-core-ultra-7-266v-256gb-ssd-16gb-ram-win-11-pro-platinum-386427",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-21419-windows-laptops-1231455496.jpg?v=1775594454&width=460",
-     "price": 30499,
-     "was": 42999,
-     "saving": 12500,
-     "pct": 29,
-     "inStock": true,
-     "category": "computers-tablets",
-     "specs": {
-      "cpu": "Intel Core Ultra 7 266V",
-      "ram": "16GB",
-      "storage": "256GB",
-      "screen": "15"
-     }
-    },
-    {
      "id": "14788091347311",
      "title": "Dell 16 Premium 16.3-inch 4K AI Laptop - Intel Core Ultra 9 285H 1TB SSD 32GB RAM RTX 5060 Win 11 Pro",
      "brand": "Dell",
@@ -340,6 +321,25 @@
       "ram": "32GB",
       "storage": "1TB",
       "screen": "16.3"
+     }
+    },
+    {
+     "id": "14759294075247",
+     "title": "Microsoft Surface 7 13.8-Inch PixelSense AI Laptop - Intel Core Ultra 5 238V 512GB SSD 32GB RAM Win 11 Pro Black",
+     "brand": "Microsoft",
+     "url": "https://www.firstshop.co.za/products/microsoft-surface-7-13-8-inch-pixelsense-ai-laptop-intel-core-ultra-5-238v-512gb-ssd-32gb-ram-win-11-pro-black-335058",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ep2-22233-windows-laptops-1178711457.jpg?v=1752785957&width=460",
+     "price": 33499,
+     "was": 44399,
+     "saving": 10900,
+     "pct": 25,
+     "inStock": true,
+     "category": "computers-tablets",
+     "specs": {
+      "cpu": "Intel Core Ultra 5 238V",
+      "ram": "32GB",
+      "storage": "512GB",
+      "screen": "13.8"
      }
     },
     {
@@ -1037,15 +1037,15 @@
      }
     },
     {
-     "id": "14727574782319",
-     "title": "Hikvision 4MP 2.8-12mm DeepinView ANPR Motorized Varifocal Bullet Camera iDS-2CD7A46G2/P-IZHS(2.8-12mm)",
+     "id": "14694281216367",
+     "title": "Hikvision 4MP 2.8mm Outdoor Audio Fixed Wi-Fi Dome Network Camera DS-2CV2141G2-IDW(2.8mm)",
      "brand": "Hikvision",
-     "url": "https://www.firstshop.co.za/products/hikvision-4mp-2-8-12mm-deepinview-anpr-motorized-varifocal-bullet-camera-ids-2cd7a46g2-p-izhs-2-8-12mm-329098",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ids-2cd7a46g2-p-izhs-2-8-12mm-security-cameras-1172885728.jpg?v=1749710954&width=460",
-     "price": 8699,
-     "was": 9999,
-     "saving": 1300,
-     "pct": 13,
+     "url": "https://www.firstshop.co.za/products/hikvision-4mp-2-8mm-outdoor-audio-fixed-wi-fi-dome-network-camera-ds-2cv2141g2-idw-2-8mm-324203",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ds-2cv2141g2-idw-2-8mm-security-cameras-1149962542.jpg?v=1742491640&width=460",
+     "price": 1299,
+     "was": 1550,
+     "saving": 251,
+     "pct": 16,
      "inStock": true,
      "category": "cctv",
      "specs": {
@@ -1094,14 +1094,14 @@
      }
     },
     {
-     "id": "8255940231332",
-     "title": "TP-Link Tapo TC65 Outdoor Security Wi-Fi Camera",
+     "id": "8611698573476",
+     "title": "TP-Link Vigi NVR1008H-8P 8-ch PoE+ Network Video Recorder",
      "brand": "TP-Link",
-     "url": "https://www.firstshop.co.za/products/tp-link-tapo-tc65-outdoor-security-wi-fi-camera-174159",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/tc65-other-accessories-43320501862564.png?v=1696517931&width=460",
-     "price": 799,
-     "was": 900,
-     "saving": 101,
+     "url": "https://www.firstshop.co.za/products/tp-link-vigi-nvr1008h-8p-8-ch-poe-network-video-recorder-186009",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/vigi-nvr1008h-8p-other-accessories-44889655214244.png?v=1715105633&width=460",
+     "price": 2050,
+     "was": 2309,
+     "saving": 259,
      "pct": 11,
      "inStock": true,
      "category": "cctv",
@@ -1113,15 +1113,15 @@
      }
     },
     {
-     "id": "14623390630255",
-     "title": "TP-Link Tapo C410 KIT(1-pack) 2K Solar-Powered Security Camera Kit",
+     "id": "8226167685284",
+     "title": "TP-Link Vigi C340(2.8mm) 4MP Outdoor Full-Colour Bullet Network Camera",
      "brand": "TP-Link",
-     "url": "https://www.firstshop.co.za/products/tp-link-tapo-c410-kit-1-pack-2k-solar-powered-security-camera-kit-309169",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/tapo-c410-kit-1-pack-security-cameras-52908079382895.jpg?v=1728446145&width=460",
-     "price": 1299,
-     "was": 1450,
-     "saving": 151,
-     "pct": 10,
+     "url": "https://www.firstshop.co.za/products/tp-link-vigi-c340-2-8mm-4mp-outdoor-full-colour-bullet-network-camera-170261",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/vigi-c340-2-8mm-other-accessories-43068995764388.png?v=1690284889&width=460",
+     "price": 980,
+     "was": 1099,
+     "saving": 119,
+     "pct": 11,
      "inStock": true,
      "category": "cctv",
      "specs": {
