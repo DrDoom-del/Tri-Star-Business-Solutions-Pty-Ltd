@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:13:07.460Z",
+ "generatedAt": "2026-12-18T17:08:37.070Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -774,25 +774,6 @@
    "icon": "💾",
    "items": [
     {
-     "id": "6870685548708",
-     "title": "LaCie d2 Professional 16TB Black External Hard Drive STHA16000800",
-     "brand": "LaCie",
-     "url": "https://www.firstshop.co.za/products/lacie-d2-professional-16tb-black-external-hard-drive-stha16000800-123410",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/stha16000800-external-hard-drives-30375730315428.png?v=1631391294&width=460",
-     "price": 14999,
-     "was": 16999,
-     "saving": 2000,
-     "pct": 12,
-     "inStock": true,
-     "category": "storage",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
      "id": "7189508587684",
      "title": "Seagate Expansion Portable Drive 2.5-inch 1TB Black External Hard Drive STKM1000400",
      "brand": "Seagate",
@@ -885,6 +866,25 @@
       "ram": "",
       "storage": "",
       "screen": "3.5"
+     }
+    },
+    {
+     "id": "14639240282479",
+     "title": "Kingston NV3 M.2 2TB PCIe 4.0 NVMe Internal SSD SNV3S/2000G",
+     "brand": "Kingston",
+     "url": "https://www.firstshop.co.za/products/kingston-nv3-m-2-2tb-pcie-4-0-nvme-internal-ssd-snv3s-2000g-313754",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/snv3s-2000g-internal-solid-state-drives-59481926533487.jpg?v=1732758580&width=460",
+     "price": 6799,
+     "was": 7599,
+     "saving": 800,
+     "pct": 11,
+     "inStock": true,
+     "category": "storage",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
      }
     }
    ]
