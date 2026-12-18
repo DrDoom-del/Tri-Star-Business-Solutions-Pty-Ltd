@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T17:08:37.070Z",
+ "generatedAt": "2026-12-18T23:15:15.439Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -549,53 +549,15 @@
      }
     },
     {
-     "id": "5855294914724",
-     "title": "HP Color Laser 179fnw A4 Multifunction Colour Business Printer 4ZB97A",
+     "id": "7217999249572",
+     "title": "HP Smart Tank 790 Wireless Duplex All-in-One Printer 4WF66A",
      "brand": "HP",
-     "url": "https://www.firstshop.co.za/products/hp-color-laser-179fnw-a4-multifunction-colour-business-printer-4zb97a-86782",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/4zb97a-multifunctional-printers-20566960472228.png?v=1631050014&width=460",
-     "price": 6999,
-     "was": 8799,
-     "saving": 1800,
-     "pct": 20,
-     "inStock": true,
-     "category": "printers",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "5867208016036",
-     "title": "Canon PG-445 Black Printer Ink Cartridge Original 8283B001 Single-pack",
-     "brand": "Canon",
-     "url": "https://www.firstshop.co.za/products/canon-pg-445-black-printer-ink-cartridge-original-8283b001-single-pack-87355",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/8283b001-ink-20692674347172.png?v=1632077090&width=460",
-     "price": 310,
-     "was": 390,
-     "saving": 80,
-     "pct": 21,
-     "inStock": true,
-     "category": "printers",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "7207764787364",
-     "title": "Canon KP-108IN Photo Paper 3115B001",
-     "brand": "Canon",
-     "url": "https://www.firstshop.co.za/products/canon-kp-108in-photo-paper-3115b001-130989",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/3115b001-ink-32914497896612.png?v=1643636846&width=460",
-     "price": 440,
-     "was": 540,
-     "saving": 100,
-     "pct": 19,
+     "url": "https://www.firstshop.co.za/products/hp-smart-tank-790-wireless-duplex-all-in-one-printer-4wf66a-139011",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/4wf66a-multifunctional-printers-42561580925092.jpg?v=1677678055&width=460",
+     "price": 7999,
+     "was": 9399,
+     "saving": 1400,
+     "pct": 15,
      "inStock": true,
      "category": "printers",
      "specs": {
@@ -625,6 +587,25 @@
      }
     },
     {
+     "id": "5867208966308",
+     "title": "Canon PG-445 Black and CL-446 Colour Printer Ink Cartridges Original 8283B004 Multi-pack",
+     "brand": "Canon",
+     "url": "https://www.firstshop.co.za/products/canon-pg-445-black-and-cl-446-colour-printer-ink-cartridges-original-8283b004-multi-pack-87356",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/8283b004-ink-20692679819428.png?v=1632068447&width=460",
+     "price": 599,
+     "was": 719,
+     "saving": 120,
+     "pct": 17,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
      "id": "5867238785188",
      "title": "Epson XL Black Cartridges for the WorkForce Pro Series Printers C13T945140 - 5000 pages",
      "brand": "Epson",
@@ -638,6 +619,25 @@
      "category": "printers",
      "specs": {
       "cpu": "5000 pages",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "5862209421476",
+     "title": "Samsung MLT-D111S Black Toner Cartridge 1,000 Pages SU819A Single-pack",
+     "brand": "Samsung",
+     "url": "https://www.firstshop.co.za/products/samsung-mlt-d111s-black-toner-cartridge-1-000-pages-su819a-single-pack-88833",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/su819a-toner-20642549072036.png?v=1631412891&width=460",
+     "price": 1350,
+     "was": 1600,
+     "saving": 250,
+     "pct": 16,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "",
       "ram": "",
       "storage": "",
       "screen": ""
@@ -896,25 +896,6 @@
    "icon": "📶",
    "items": [
     {
-     "id": "8460150341796",
-     "title": "Ubiquiti UniFi U6 Plus Dual Band WiFi 6 Wireless Access Point",
-     "brand": "Ubiquiti",
-     "url": "https://www.firstshop.co.za/products/ubiquiti-unifi-u6-plus-dual-band-wifi-6-wireless-access-point-184295",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/u6-wireless-access-points-44441769967780.png?v=1711458283&width=460",
-     "price": 1999,
-     "was": 2499,
-     "saving": 500,
-     "pct": 20,
-     "inStock": true,
-     "category": "networking",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
      "id": "5871407562916",
      "title": "Tenda AC8 Wi-Fi 5 Wireless Router - Dual-band 2.4GHz and 5GHz Gigabit Ethernet Black",
      "brand": "Tenda",
@@ -953,6 +934,25 @@
      }
     },
     {
+     "id": "8460150341796",
+     "title": "Ubiquiti UniFi U6 Plus Dual Band WiFi 6 Wireless Access Point",
+     "brand": "Ubiquiti",
+     "url": "https://www.firstshop.co.za/products/ubiquiti-unifi-u6-plus-dual-band-wifi-6-wireless-access-point-184295",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/u6-wireless-access-points-44441769967780.png?v=1711458283&width=460",
+     "price": 2199,
+     "was": 2599,
+     "saving": 400,
+     "pct": 15,
+     "inStock": true,
+     "category": "networking",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
      "id": "14623391252847",
      "title": "TP-Link Deco X50(1-pack) AX3000 Whole Home Mesh Wi-Fi 6 System",
      "brand": "TP-Link",
@@ -977,9 +977,9 @@
      "brand": "TP-Link",
      "url": "https://www.firstshop.co.za/products/tp-link-eap115-wireless-access-point-300-mbit-s-power-over-ethernet-poe-white-96657",
      "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/eap115-wireless-access-points-20698409566372.png?v=1630323349&width=460",
-     "price": 450,
-     "was": 530,
-     "saving": 80,
+     "price": 510,
+     "was": 600,
+     "saving": 90,
      "pct": 15,
      "inStock": true,
      "category": "networking",
@@ -1027,6 +1027,25 @@
      "was": 13199,
      "saving": 2000,
      "pct": 15,
+     "inStock": true,
+     "category": "cctv",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "8226109030564",
+     "title": "TP-Link Tapo C320WS Outdoor Security Wi-Fi Camera",
+     "brand": "TP-Link",
+     "url": "https://www.firstshop.co.za/products/tp-link-tapo-c320ws-outdoor-security-wi-fi-camera-170245",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/tapo-c320ws-other-accessories-43068344598692.png?v=1690272107&width=460",
+     "price": 999,
+     "was": 1199,
+     "saving": 200,
+     "pct": 17,
      "inStock": true,
      "category": "cctv",
      "specs": {
@@ -1111,25 +1130,6 @@
       "storage": "",
       "screen": ""
      }
-    },
-    {
-     "id": "8226167685284",
-     "title": "TP-Link Vigi C340(2.8mm) 4MP Outdoor Full-Colour Bullet Network Camera",
-     "brand": "TP-Link",
-     "url": "https://www.firstshop.co.za/products/tp-link-vigi-c340-2-8mm-4mp-outdoor-full-colour-bullet-network-camera-170261",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/vigi-c340-2-8mm-other-accessories-43068995764388.png?v=1690284889&width=460",
-     "price": 980,
-     "was": 1099,
-     "saving": 119,
-     "pct": 11,
-     "inStock": true,
-     "category": "cctv",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
     }
    ]
   },
@@ -1149,25 +1149,6 @@
      "was": 4699,
      "saving": 1300,
      "pct": 28,
-     "inStock": true,
-     "category": "accessories",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "5871738847396",
-     "title": "Logitech C922 Pro Stream Webcam Including Tripod 960-001088",
-     "brand": "Logitech",
-     "url": "https://www.firstshop.co.za/products/logitech-c922-pro-stream-webcam-including-tripod-960-001088-100561",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/960-001088-webcams-20742684115108.png?v=1630584344&width=460",
-     "price": 1599,
-     "was": 2049,
-     "saving": 450,
-     "pct": 22,
      "inStock": true,
      "category": "accessories",
      "specs": {
@@ -1216,14 +1197,14 @@
      }
     },
     {
-     "id": "8697405112484",
-     "title": "Poly Blackwire 3325 Stereo Microsoft Teams Certified USB-C Headset 8X222AA",
-     "brand": "Poly",
-     "url": "https://www.firstshop.co.za/products/poly-blackwire-3325-stereo-microsoft-teams-certified-usb-c-headset-8x222aa-187768",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/8x222aa-headsets-45237438840996.png?v=1718190825&width=460",
-     "price": 910,
-     "was": 1150,
-     "saving": 240,
+     "id": "5871745171620",
+     "title": "Logitech C270 HD Webcam 960-001063",
+     "brand": "Logitech",
+     "url": "https://www.firstshop.co.za/products/logitech-c270-hd-webcam-960-001063-100557",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/960-001063-webcams-20742730350756.png?v=1630586151&width=460",
+     "price": 300,
+     "was": 379,
+     "saving": 79,
      "pct": 21,
      "inStock": true,
      "category": "accessories",
@@ -1244,6 +1225,25 @@
      "was": 1999,
      "saving": 400,
      "pct": 20,
+     "inStock": true,
+     "category": "accessories",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "8508551659684",
+     "title": "Poly Voyager 4320 Microsoft Teams Certified USB-A Stereo Headset with BT700 Dongle 77Y98AA",
+     "brand": "Poly",
+     "url": "https://www.firstshop.co.za/products/poly-voyager-4320-microsoft-teams-certified-usb-a-stereo-headset-with-bt700-dongle-77y98aa-184840",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/77y98aa-headsets-44587239014564.png?v=1712747079&width=460",
+     "price": 2750,
+     "was": 3299,
+     "saving": 549,
+     "pct": 17,
      "inStock": true,
      "category": "accessories",
      "specs": {
@@ -1300,57 +1300,19 @@
      }
     },
     {
-     "id": "15010857222511",
-     "title": "Bitdefender Total Security Family 25 Device 1-Year Subscription Download",
+     "id": "14709918040431",
+     "title": "Bitdefender Premium VPN 5 Device 1-Year Subscription Download",
      "brand": "Bitdefender",
-     "url": "https://www.firstshop.co.za/products/bitdefender-total-security-family-25-device-1-year-subscription-download-398034",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/ts24zzcsn1225len-antivirus-security-1246755047.jpg?v=1782921810&width=460",
-     "price": 650,
-     "was": 860,
-     "saving": 210,
-     "pct": 24,
+     "url": "https://www.firstshop.co.za/products/bitdefender-premium-vpn-5-device-1-year-subscription-download-326284",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/vp02zzcsn1205len-antivirus-security-1161429351.jpg?v=1746708798&width=460",
+     "price": 180,
+     "was": 230,
+     "saving": 50,
+     "pct": 22,
      "inStock": true,
      "category": "software",
      "specs": {
       "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "15010847195503",
-     "title": "Bitdefender Anti-Virus PLUS Multi Platform 3 Device 1-Year Subscription Download",
-     "brand": "Bitdefender",
-     "url": "https://www.firstshop.co.za/products/bitdefender-anti-virus-plus-multi-platform-3-device-1-year-subscription-download-398031",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/av24zzcsn1203len-antivirus-security-1246755050.jpg?v=1782921836&width=460",
-     "price": 280,
-     "was": 370,
-     "saving": 90,
-     "pct": 24,
-     "inStock": true,
-     "category": "software",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "8617092907172",
-     "title": "Kaspersky Standard 1-Device 1 year Base Download Pack - South African Edition",
-     "brand": "Kaspersky",
-     "url": "https://www.firstshop.co.za/products/kaspersky-standard-1-device-1-year-base-download-pack-south-african-edition-186106",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/kl10419dafs-antivirus-security-44906799071396.png?v=1715261864&width=460",
-     "price": 240,
-     "was": 300,
-     "saving": 60,
-     "pct": 20,
-     "inStock": true,
-     "category": "software",
-     "specs": {
-      "cpu": "South African Edition",
       "ram": "",
       "storage": "",
       "screen": ""
@@ -1366,6 +1328,44 @@
      "was": 650,
      "saving": 120,
      "pct": 18,
+     "inStock": true,
+     "category": "software",
+     "specs": {
+      "cpu": "South African Edition",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "14818887631215",
+     "title": "Bitdefender Total Security 5 Device with Premium VPN 5 Device 1-Year Subscription Download Bundle",
+     "brand": "Bitdefender",
+     "url": "https://www.firstshop.co.za/products/bitdefender-total-security-5-device-with-premium-vpn-5-device-1-year-subscription-download-bundle-375020",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/vp5ts5fspromo-antivirus-security-1261246491.png?v=1791291209&width=460",
+     "price": 499,
+     "was": 599,
+     "saving": 100,
+     "pct": 17,
+     "inStock": true,
+     "category": "software",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "8617242525860",
+     "title": "Kaspersky Premium + Customer Support 3-Device 1 year Base Download Pack - South African Edition",
+     "brand": "Kaspersky",
+     "url": "https://www.firstshop.co.za/products/kaspersky-premium-customer-support-3-device-1-year-base-download-pack-south-african-edition-186130",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/kl10479dcfs-antivirus-security-44907527536804.png?v=1715270153&width=460",
+     "price": 450,
+     "was": 540,
+     "saving": 90,
+     "pct": 17,
      "inStock": true,
      "category": "software",
      "specs": {
@@ -1422,25 +1422,6 @@
      }
     },
     {
-     "id": "5871651127460",
-     "title": "Logitech Z906 Surround Sound Speakers 5.1 THX 500w RMS 980-000468",
-     "brand": "Logitech",
-     "url": "https://www.firstshop.co.za/products/logitech-z906-surround-sound-speakers-5-1-thx-500w-rms-980-000468-100868",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/980-000468-speakers-20742288703652.png?v=1630551408&width=460",
-     "price": 5999,
-     "was": 7999,
-     "saving": 2000,
-     "pct": 25,
-     "inStock": true,
-     "category": "tv-audio",
-     "specs": {
-      "cpu": "",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
      "id": "7265504395428",
      "title": "Parrot Projector Ceiling Mounting Bracket 430x650mm OP0300",
      "brand": "Parrot",
@@ -1488,6 +1469,25 @@
      "was": 11499,
      "saving": 1700,
      "pct": 15,
+     "inStock": true,
+     "category": "tv-audio",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
+     "id": "7107417637028",
+     "title": "Jabra Speak 510 USB and BT Speakerphone 7510-109",
+     "brand": "Jabra",
+     "url": "https://www.firstshop.co.za/products/jabra-speak-510-usb-and-bt-speakerphone-7510-109-114393",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/7510-109-video-conferencing-32199070384292.png?v=1636991073&width=460",
+     "price": 2450,
+     "was": 2900,
+     "saving": 450,
+     "pct": 16,
      "inStock": true,
      "category": "tv-audio",
      "specs": {
