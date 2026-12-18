@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:17:59.593Z",
+ "generatedAt": "2026-12-18T10:13:07.460Z",
  "source": "https://www.firstshop.co.za",
  "topSaving": 35500,
  "items": [
@@ -606,6 +606,25 @@
      }
     },
     {
+     "id": "14717725606255",
+     "title": "Epson 112 EcoTank 4-colour Ink Cartridge Original C13T06C64A Multipack",
+     "brand": "Epson",
+     "url": "https://www.firstshop.co.za/products/epson-112-ecotank-4-colour-ink-cartridge-original-c13t06c64a-multipack-326710",
+     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/files/c13t06c64a-inkjet-ink-cartridges-1170305442.jpg?v=1748344745&width=460",
+     "price": 1250,
+     "was": 1500,
+     "saving": 250,
+     "pct": 17,
+     "inStock": true,
+     "category": "printers",
+     "specs": {
+      "cpu": "",
+      "ram": "",
+      "storage": "",
+      "screen": ""
+     }
+    },
+    {
      "id": "5867238785188",
      "title": "Epson XL Black Cartridges for the WorkForce Pro Series Printers C13T945140 - 5000 pages",
      "brand": "Epson",
@@ -619,25 +638,6 @@
      "category": "printers",
      "specs": {
       "cpu": "5000 pages",
-      "ram": "",
-      "storage": "",
-      "screen": ""
-     }
-    },
-    {
-     "id": "7268883923108",
-     "title": "Zebra ZD230 Label Printer Direct - Thermal 203 x 203 DPI Wired ZD23042-D0EC00EZ",
-     "brand": "Zebra",
-     "url": "https://www.firstshop.co.za/products/zebra-zd230-label-printer-direct-thermal-203-x-203-dpi-wired-zd23042-d0ec00ez-129812",
-     "image": "https://cdn.shopify.com/s/files/1/0457/5893/9300/products/zd23042-d0ec00ez-label-printers-33447472398500.png?v=1649080416&width=460",
-     "price": 6199,
-     "was": 7039,
-     "saving": 840,
-     "pct": 12,
-     "inStock": true,
-     "category": "printers",
-     "specs": {
-      "cpu": "Thermal 203 x 203 DPI Wired ZD23042-D0EC00EZ",
       "ram": "",
       "storage": "",
       "screen": ""
